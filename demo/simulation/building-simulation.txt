@@ -1,0 +1,278 @@
+' ============================================================================
+' REST API Examples, building simulation (Script program)
+'
+' Drives the demo points so the REST API returns live, changing values and
+' reacts to setpoint writes and forces. Import this file into a Script program
+' under /Server 1/REST API Examples, bind the variables, and set the Task.
+' See SIMULATION.md for the model, the binding tables, and the setup steps.
+'
+' The program is one unlabeled line with no Goto and no Wait, so it runs once
+' on every cycle of its task. Task 4 gives a 5 second cycle.
+'
+' Minimum viable: keep the AHU-1 part and delete the IoT, Loads, Site Summary,
+' and Meter counters parts together with their declarations.
+' ============================================================================
+
+' ---- AHU-1 inputs, read only. A force on the fan command always wins. ------
+Numeric Input SupplyTempSp, Co2Sp, OccTempSp
+Numeric Input FanCmd, FanStart, HeatEnable, CoolEnable
+
+' ---- AHU-1 outputs ----------------------------------------------------------
+Numeric Output OutdoorTemp, ReturnTemp, MixedTemp, SupplyTemp
+Numeric Output SupplyHum, ReturnHum, SupplyPres, SupplyFlow
+Numeric Output Co2Level, FilterDp, FanStatus, FilterStatus
+Numeric Output ReturnFanCmd, HeatValve, CoolValve, DamperCmd
+Numeric Output OccMode, UnitMode, AlarmFlag
+String Output UnitStatus
+
+' ---- IoT Sensors outputs (optional) ----------------------------------------
+Numeric Output Z1Temp, Z1Hum, Z1Co2, Z1Lux, Z1Snd, Z1Pm, Z1Occ, Z1Bat
+Numeric Output Z2Temp, Z2Hum, Z2Co2, Z2Lux, Z2Snd, Z2Pm, Z2Occ, Z2Bat
+
+' ---- Loads and Site Summary outputs (optional) -----------------------------
+Numeric Output HvacKw, LightKw, SmallKw, EvKw, SolarKw, WaterFlow, GasFlow
+Numeric Output TotalLoad, TotalUtility, Renewable, CarbonInt
+Numeric Output MeanTemp, MeanHum, OccZones, EnergyInt
+
+' ---- Meter counters (optional). Running totals the consumption monitors read.
+Numeric Output MainKwh, HvacKwh, LightKwh, SmallKwh, EvKwh, SolarKwh
+Numeric Output WaterM3, GasM3
+
+' ---- Meter readings (optional). Read back once after a restart, see below.
+Numeric Input MainSeed, HvacSeed, LightSeed, SmallSeed
+Numeric Input EvSeed, SolarSeed, WaterSeed, GasSeed
+
+' ---- Local variables --------------------------------------------------------
+Numeric ClockNow, ClockLast, Elapsed, Co2Zone2, Startup, Seeded
+Numeric SpSat, SpOcc, SpCo2, FanPct, Sane, Warm
+Numeric Daylight, Noise, Occupied, Demand, Target
+Numeric FanOn, Outdoor, RetAir, Mixed, Supply, Damper, Flow
+Numeric CoolV, HeatV, Fdp, DirtyFlt, ModeNum, AlarmOn
+Numeric Zone2Occ, Temp1, Temp2, Hum1, Hum2
+Numeric HvacLd, LightLd, SmallLd, EvLd, SolarLd, LoadSum
+String ModeText
+
+' ---- Time of day, daylight, occupancy ---------------------------------------
+' HOD is the decimal hour. Weekday is 1 for Sunday and 7 for Saturday.
+Daylight = Maximum (0, 1 - Abs (HOD - 13) / 6)
+Noise = Random (Second) / 32767 - 0.5
+Occupied = 0
+If Weekday >= 2 and Weekday <= 6 and HOD >= 7 and HOD < 19 then Occupied = 1
+
+' ---- Inputs, limited to a sensible range --------------------------------------
+' An operator or a REST client can write any number to a setpoint, including a
+' value that is not a number. Each input is copied into a local that starts at
+' a safe default and only takes the input when it is inside the range. A value
+' that is not a number fails every comparison, so the default stays.
+SpSat = 15
+If SupplyTempSp >= 5 and SupplyTempSp <= 35 then SpSat = SupplyTempSp
+If SupplyTempSp < 5 then SpSat = 5
+If SupplyTempSp > 35 then SpSat = 35
+SpOcc = 21
+If OccTempSp >= 15 and OccTempSp <= 28 then SpOcc = OccTempSp
+If OccTempSp < 15 then SpOcc = 15
+If OccTempSp > 28 then SpOcc = 28
+SpCo2 = 800
+If Co2Sp >= 400 and Co2Sp <= 2000 then SpCo2 = Co2Sp
+If Co2Sp < 400 then SpCo2 = 400
+If Co2Sp > 2000 then SpCo2 = 2000
+FanPct = 0
+If FanCmd > 0 and FanCmd <= 100 then FanPct = FanCmd
+If FanCmd > 100 then FanPct = 100
+
+' ============================================================================
+' AHU-1 (minimum viable part)
+' ============================================================================
+
+' Fan. The program reads the command and never writes it.
+FanOn = 0
+If FanStart = 1 and FanPct > 5 then FanOn = 1
+FanStatus = FanOn
+ReturnFanCmd = Maximum (0, FanPct - 5)
+
+' Pressure and flow follow the fan. Forcing the fan command moves both.
+Flow = FanOn * (FanPct * 42 + Noise * 10)
+SupplyPres = FanOn * (FanPct * 3.3 + Noise)
+SupplyFlow = Flow
+
+' Air temperatures. Mixed air is the damper-weighted blend of outdoor and return.
+Outdoor = 5 + 10 * Maximum (0, 1 - Abs (HOD - 15) / 10) + Noise
+RetAir = SpOcc + 1.5 + Noise * 0.4
+Damper = Maximum (20, Minimum (100, 25 + Occupied * 35 - (SpCo2 - 650) * 0.05))
+Mixed = (Damper / 100) * Outdoor + (1 - Damper / 100) * RetAir
+OutdoorTemp = Outdoor
+ReturnTemp = RetAir
+DamperCmd = Damper
+MixedTemp = Mixed
+
+' Coils drive supply air to the setpoint. The cooling coil can remove 12 K and
+' the heating coil can add 15 K. Supply air approaches its target over a few
+' cycles, so a setpoint write shows as a visible swing.
+CoolV = 0
+HeatV = 0
+Target = RetAir
+If FanOn = 1 then
+  Demand = SpSat - Mixed
+  If Demand < 0 then
+    CoolV = Minimum (100, Abs (Demand) * 100 / 12) * CoolEnable
+  Else
+    HeatV = Minimum (100, Demand * 100 / 15) * HeatEnable
+  Endif
+  Target = Mixed - (CoolV / 100) * 12 + (HeatV / 100) * 15
+Endif
+' Start the lag at its target, so a restart does not show supply air climbing
+' from zero and dipping under the low alarm limit.
+If Warm = 0 then Supply = Target
+Warm = 1
+Supply = Supply + (Target - Supply) * 0.3
+' Restart the lag from return air if it ever holds a value that is not a number.
+Sane = 0
+If Supply > -50 and Supply < 100 then Sane = 1
+If Sane = 0 then Supply = RetAir
+CoolValve = CoolV
+HeatValve = HeatV
+SupplyTemp = Supply + Noise * 0.2
+
+' Humidity, CO2 (lower when the damper opens), and the filter.
+SupplyHum = 42 + Occupied * 3 + Noise
+ReturnHum = 48 + Occupied * 4 + Noise
+Co2Level = Maximum (400, Minimum (1500, 430 + Occupied * (520 - (Damper - 20) * 4) + Noise * 5))
+Fdp = 60 + Flow / 90 + Noise
+DirtyFlt = 0
+If Fdp > 200 then DirtyFlt = 1
+FilterDp = Fdp
+FilterStatus = DirtyFlt
+
+' Occupancy mode. 0 unoccupied, 1 occupied, 2 standby at weekends.
+ModeNum = 0
+If Occupied = 1 then ModeNum = 1
+If Weekday = 1 or Weekday = 7 then ModeNum = 2
+OccMode = ModeNum
+
+' Unit mode. 0 off, 1 heating, 2 cooling, 3 economizer.
+ModeNum = 0
+ModeText = "Off"
+If FanOn = 1 then
+  ModeNum = 3
+  ModeText = "Economizer"
+  If HeatV > 0 then
+    ModeNum = 1
+    ModeText = "Heating"
+  Endif
+  If CoolV > 0 then
+    ModeNum = 2
+    ModeText = "Cooling"
+  Endif
+Endif
+UnitMode = ModeNum
+UnitStatus = ModeText
+
+AlarmOn = 0
+If Supply > SpSat + 5 or DirtyFlt = 1 then AlarmOn = 1
+AlarmFlag = AlarmOn
+
+' ============================================================================
+' IoT Sensors (optional)
+' ============================================================================
+
+Temp1 = SpOcc + 0.8 + Noise * 0.4
+Hum1 = 46 + Noise
+Z1Occ = Occupied
+Z1Temp = Temp1
+Z1Hum = Hum1
+Z1Co2 = Maximum (420, 430 + Occupied * 320 + Noise * 5)
+Z1Lux = Round (Daylight * 400 + Occupied * 120)
+Z1Snd = 35 + Occupied * 10 + Noise
+Z1Pm = Maximum (2, 8 + Noise)
+Z1Bat = 92
+
+' Zone 2 is the meeting rooms, occupied in alternate minutes.
+Zone2Occ = 0
+If Occupied = 1 and Minute MOD 2 = 0 then Zone2Occ = 1
+Temp2 = SpOcc + 1.4 + Noise * 0.4
+Hum2 = 45 + Noise
+Z2Occ = Zone2Occ
+Z2Temp = Temp2
+Z2Hum = Hum2
+' CO2 builds up and decays over a few minutes, it does not step.
+Co2Zone2 = Co2Zone2 + (430 + Zone2Occ * 520 - Co2Zone2) * 0.05
+Z2Co2 = Maximum (420, Co2Zone2 + Noise * 6)
+Z2Lux = Round (Daylight * 420 + Zone2Occ * 180)
+Z2Snd = 33 + Zone2Occ * 12 + Noise
+Z2Pm = Maximum (2, 11 + Noise)
+Z2Bat = 87
+
+' ============================================================================
+' Loads (optional, the sources the energy meters accumulate)
+' ============================================================================
+
+HvacLd = Round (20 + (FanPct / 100) * 60 * FanOn + ((CoolV + HeatV) / 100) * 80)
+LightLd = Round (10 + Occupied * (70 - Daylight * 30))
+SmallLd = Round (40 + Occupied * 70)
+EvLd = Round (5 + Occupied * 20)
+SolarLd = Round (Daylight * 90)
+HvacKw = HvacLd
+LightKw = LightLd
+SmallKw = SmallLd
+EvKw = EvLd
+SolarKw = SolarLd
+WaterFlow = Maximum (0, Occupied * 3 + Noise)
+GasFlow = Maximum (0, 0.5 + (20 - Outdoor) * 0.05 + Noise * 0.1)
+
+' ============================================================================
+' Site Summary (optional)
+' ============================================================================
+
+LoadSum = HvacLd + LightLd + SmallLd + EvLd
+TotalLoad = LoadSum
+Renewable = SolarLd
+TotalUtility = Maximum (0, LoadSum - SolarLd)
+CarbonInt = Round (250 - Daylight * 100 + Noise * 5)
+MeanTemp = (Temp1 + Temp2) / 2
+MeanHum = (Hum1 + Hum2) / 2
+OccZones = Occupied + Zone2Occ
+EnergyInt = 118 + Noise
+
+' ============================================================================
+' Meter counters (optional, the values the energy meters monitor)
+' ============================================================================
+
+' A consumption monitor reads a running total, the way a real meter reports
+' kWh, and works out the consumption per hour, day and month itself. Each
+' counter adds the load times the seconds since the previous cycle, taken
+' from the server clock, so the totals are right for any Task setting.
+ClockNow = Hour * 3600 + Minute * 60 + Second
+Elapsed = ClockNow - ClockLast
+If Elapsed < 0 then Elapsed = Elapsed + 86400
+If Elapsed > 60 then Elapsed = 0
+ClockLast = ClockNow
+
+' A program output is not kept through a server restart, and a consumption
+' monitor stops and asks for confirmation when its counter falls. So after a
+' restart the counters stay unwritten for three cycles while the bindings come
+' up, then carry on from the last reading each meter still holds.
+If Seeded = 0 then
+  Startup = Startup + 1
+  If Startup >= 3 then
+    MainKwh = Maximum (0, MainSeed)
+    HvacKwh = Maximum (0, HvacSeed)
+    LightKwh = Maximum (0, LightSeed)
+    SmallKwh = Maximum (0, SmallSeed)
+    EvKwh = Maximum (0, EvSeed)
+    SolarKwh = Maximum (0, SolarSeed)
+    WaterM3 = Maximum (0, WaterSeed)
+    GasM3 = Maximum (0, GasSeed)
+    Seeded = 1
+  Endif
+Endif
+
+If Seeded = 1 then
+  MainKwh = MainKwh + LoadSum * Elapsed / 3600
+  HvacKwh = HvacKwh + HvacLd * Elapsed / 3600
+  LightKwh = LightKwh + LightLd * Elapsed / 3600
+  SmallKwh = SmallKwh + SmallLd * Elapsed / 3600
+  EvKwh = EvKwh + EvLd * Elapsed / 3600
+  SolarKwh = SolarKwh + SolarLd * Elapsed / 3600
+  WaterM3 = WaterM3 + WaterFlow * Elapsed / 3600
+  GasM3 = GasM3 + GasFlow * Elapsed / 3600
+Endif

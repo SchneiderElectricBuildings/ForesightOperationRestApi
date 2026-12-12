@@ -1,0 +1,19 @@
+{
+  "name": "foresight-rest-read-write-nodejs",
+  "version": "1.0.0",
+  "description": "Read a Foresight Operation property value, write a new value, and restore it",
+  "type": "module",
+  "main": "read_write.js",
+  "private": true,
+  "scripts": {
+    "start": "node read_write.js",
+    "test": "node read_write.js --help"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "16.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

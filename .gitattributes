@@ -1,0 +1,3 @@
+# Linguist treats `examples/` as documentation by default, which hides the
+# Python, Node.js, and .NET samples from the repository language bar.
+examples/** linguist-documentation=false

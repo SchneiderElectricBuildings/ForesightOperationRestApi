@@ -1,0 +1,2339 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ObjectSet ExportMode="Library" Note="TypesFirst" SemanticsFilter="Library" Version="8.0.1.20">
+  <MetaInformation>
+    <ExportMode Value="Library"/>
+    <SemanticsFilter Value="None"/>
+    <RuntimeVersion Value="8.0.1.20"/>
+    <SourceVersion Value="8.0.1.20"/>
+    <ServerFullPath Value="/Server 1"/>
+  </MetaInformation>
+  <Types>
+    <ObjectType Name            = "udt.ormkshtjxx7urja5hyjohscwjm.zjqgbmvoysaf4svfovi2uwfaejrfwjgr"
+                DisplayName     = ""
+                Description     = ""
+                Base            = "script.Program"
+                Icon            = ""
+                Abstract        = "0"
+                Implements      = ""
+                DefaultProperty = ""
+                Version         = "1"
+                >
+      <PropertyTab Name = "BASIC">
+        <PropertyGroup Name = "STATUS">
+          <Parameter Name                  = "Complete"
+                     DisplayName           = "Compilation valid"
+                     Description           = "Tells if the program is complete and that it can be run by the server"
+                     Visibility            = "Summary"
+                     Optional              = "0"
+                     ReadOnly              = "1"
+                     Static                = "1"
+                     RTWriteable           = "0"
+                     Unique                = "No"
+                     Copy                  = "0"
+                     Nullable              = "0"
+                     >
+              <Type Configurable = "No" Value = "system.pt.Boolean"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitValue DataType="1" Value="1"/>
+          </Parameter>
+          <Parameter Name                  = "CompilerVersion"
+                     DisplayName           = "Compiler version"
+                     Description           = "Compiler version"
+                     Visibility            = "Normal"
+                     Optional              = "0"
+                     ReadOnly              = "1"
+                     Static                = "1"
+                     RTWriteable           = "0"
+                     Unique                = "No"
+                     Copy                  = "0"
+                     Nullable              = "0"
+                     >
+              <Type Configurable = "No" Value = "system.pt.String"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitValue DataType="6" Value="1"/>
+          </Parameter>
+        </PropertyGroup>
+        <PropertyGroup Name = "CONFIGURATION">
+          <Parameter Name                  = "File"
+                     DisplayName           = "File"
+                     Description           = "Script Program file"
+                     Visibility            = "Hidden"
+                     Optional              = "0"
+                     ReadOnly              = "1"
+                     Static                = "1"
+                     RTWriteable           = "0"
+                     Unique                = "No"
+                     Copy                  = "0"
+                     Nullable              = "0"
+                     >
+              <Type Configurable = "No" Value = "system.pt.String"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitValue DataType="6" Value="&lt;PEObject CompilationSuccess=&quot;true&quot; DateChanged=&quot;2461369.074691554&quot; LineNumberDeclarationsEnd=&quot;57&quot; LineProgramEntry=&quot;0&quot; ProgramEntry=&quot;442&quot; ScriptCompilerVersion=&quot;1&quot; ScriptObjectType=&quot;1&quot; Version=&quot;1&quot;&gt;&#xA; &lt;Code CodeEncrypted=&quot;false&quot; Version=&quot;1&quot;&gt;JyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09&#xD;&#xA;PT09PT09PT09PT09PT09PT09PT09PT09DQonIFJFU1QgQVBJIEV4YW1wbGVzLCBidWlsZGlu&#xD;&#xA;ZyBzaW11bGF0aW9uIChTY3JpcHQgcHJvZ3JhbSkNCicNCicgRHJpdmVzIHRoZSBkZW1vIHBv&#xD;&#xA;aW50cyBzbyB0aGUgUkVTVCBBUEkgcmV0dXJucyBsaXZlLCBjaGFuZ2luZyB2YWx1ZXMgYW5k&#xD;&#xA;DQonIHJlYWN0cyB0byBzZXRwb2ludCB3cml0ZXMgYW5kIGZvcmNlcy4gSW1wb3J0IHRoaXMg&#xD;&#xA;ZmlsZSBpbnRvIGEgU2NyaXB0IHByb2dyYW0NCicgdW5kZXIgL1NlcnZlciAxL1JFU1QgQVBJ&#xD;&#xA;IEV4YW1wbGVzLCBiaW5kIHRoZSB2YXJpYWJsZXMsIGFuZCBzZXQgdGhlIFRhc2suDQonIFNl&#xD;&#xA;ZSBTSU1VTEFUSU9OLm1kIGZvciB0aGUgbW9kZWwsIHRoZSBiaW5kaW5nIHRhYmxlcywgYW5k&#xD;&#xA;IHRoZSBzZXR1cCBzdGVwcy4NCicNCicgVGhlIHByb2dyYW0gaXMgb25lIHVubGFiZWxlZCBs&#xD;&#xA;aW5lIHdpdGggbm8gR290byBhbmQgbm8gV2FpdCwgc28gaXQgcnVucyBvbmNlDQonIG9uIGV2&#xD;&#xA;ZXJ5IGN5Y2xlIG9mIGl0cyB0YXNrLiBUYXNrIDQgZ2l2ZXMgYSA1IHNlY29uZCBjeWNsZS4N&#xD;&#xA;CicNCicgTWluaW11bSB2aWFibGU6IGtlZXAgdGhlIEFIVS0xIHBhcnQgYW5kIGRlbGV0ZSB0&#xD;&#xA;aGUgSW9ULCBMb2FkcywgU2l0ZSBTdW1tYXJ5LA0KJyBhbmQgTWV0ZXIgY291bnRlcnMgcGFy&#xD;&#xA;dHMgdG9nZXRoZXIgd2l0aCB0aGVpciBkZWNsYXJhdGlvbnMuDQonID09PT09PT09PT09PT09&#xD;&#xA;PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09&#xD;&#xA;PT09PT09PT0NCg0KJyAtLS0tIEFIVS0xIGlucHV0cywgcmVhZCBvbmx5LiBBIGZvcmNlIG9u&#xD;&#xA;IHRoZSBmYW4gY29tbWFuZCBhbHdheXMgd2lucy4gLS0tLS0tDQpOdW1lcmljIElucHV0IFN1&#xD;&#xA;cHBseVRlbXBTcCwgQ28yU3AsIE9jY1RlbXBTcA0KTnVtZXJpYyBJbnB1dCBGYW5DbWQsIEZh&#xD;&#xA;blN0YXJ0LCBIZWF0RW5hYmxlLCBDb29sRW5hYmxlDQoNCicgLS0tLSBBSFUtMSBvdXRwdXRz&#xD;&#xA;IC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0t&#xD;&#xA;LS0tLS0NCk51bWVyaWMgT3V0cHV0IE91dGRvb3JUZW1wLCBSZXR1cm5UZW1wLCBNaXhlZFRl&#xD;&#xA;bXAsIFN1cHBseVRlbXANCk51bWVyaWMgT3V0cHV0IFN1cHBseUh1bSwgUmV0dXJuSHVtLCBT&#xD;&#xA;dXBwbHlQcmVzLCBTdXBwbHlGbG93DQpOdW1lcmljIE91dHB1dCBDbzJMZXZlbCwgRmlsdGVy&#xD;&#xA;RHAsIEZhblN0YXR1cywgRmlsdGVyU3RhdHVzDQpOdW1lcmljIE91dHB1dCBSZXR1cm5GYW5D&#xD;&#xA;bWQsIEhlYXRWYWx2ZSwgQ29vbFZhbHZlLCBEYW1wZXJDbWQNCk51bWVyaWMgT3V0cHV0IE9j&#xD;&#xA;Y01vZGUsIFVuaXRNb2RlLCBBbGFybUZsYWcNClN0cmluZyBPdXRwdXQgVW5pdFN0YXR1cw0K&#xD;&#xA;DQonIC0tLS0gSW9UIFNlbnNvcnMgb3V0cHV0cyAob3B0aW9uYWwpIC0tLS0tLS0tLS0tLS0t&#xD;&#xA;LS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCk51bWVyaWMgT3V0cHV0IFoxVGVtcCwgWjFI&#xD;&#xA;dW0sIFoxQ28yLCBaMUx1eCwgWjFTbmQsIFoxUG0sIFoxT2NjLCBaMUJhdA0KTnVtZXJpYyBP&#xD;&#xA;dXRwdXQgWjJUZW1wLCBaMkh1bSwgWjJDbzIsIFoyTHV4LCBaMlNuZCwgWjJQbSwgWjJPY2Ms&#xD;&#xA;IFoyQmF0DQoNCicgLS0tLSBMb2FkcyBhbmQgU2l0ZSBTdW1tYXJ5IG91dHB1dHMgKG9wdGlv&#xD;&#xA;bmFsKSAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQ0KTnVtZXJpYyBPdXRwdXQgSHZh&#xD;&#xA;Y0t3LCBMaWdodEt3LCBTbWFsbEt3LCBFdkt3LCBTb2xhckt3LCBXYXRlckZsb3csIEdhc0Zs&#xD;&#xA;b3cNCk51bWVyaWMgT3V0cHV0IFRvdGFsTG9hZCwgVG90YWxVdGlsaXR5LCBSZW5ld2FibGUs&#xD;&#xA;IENhcmJvbkludA0KTnVtZXJpYyBPdXRwdXQgTWVhblRlbXAsIE1lYW5IdW0sIE9jY1pvbmVz&#xD;&#xA;LCBFbmVyZ3lJbnQNCg0KJyAtLS0tIE1ldGVyIGNvdW50ZXJzIChvcHRpb25hbCkuIFJ1bm5p&#xD;&#xA;bmcgdG90YWxzIHRoZSBjb25zdW1wdGlvbiBtb25pdG9ycyByZWFkLg0KTnVtZXJpYyBPdXRw&#xD;&#xA;dXQgTWFpbkt3aCwgSHZhY0t3aCwgTGlnaHRLd2gsIFNtYWxsS3doLCBFdkt3aCwgU29sYXJL&#xD;&#xA;d2gNCk51bWVyaWMgT3V0cHV0IFdhdGVyTTMsIEdhc00zDQoNCicgLS0tLSBNZXRlciByZWFk&#xD;&#xA;aW5ncyAob3B0aW9uYWwpLiBSZWFkIGJhY2sgb25jZSBhZnRlciBhIHJlc3RhcnQsIHNlZSBi&#xD;&#xA;ZWxvdy4NCk51bWVyaWMgSW5wdXQgTWFpblNlZWQsIEh2YWNTZWVkLCBMaWdodFNlZWQsIFNt&#xD;&#xA;YWxsU2VlZA0KTnVtZXJpYyBJbnB1dCBFdlNlZWQsIFNvbGFyU2VlZCwgV2F0ZXJTZWVkLCBH&#xD;&#xA;YXNTZWVkDQoNCicgLS0tLSBMb2NhbCB2YXJpYWJsZXMgLS0tLS0tLS0tLS0tLS0tLS0tLS0t&#xD;&#xA;LS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCk51bWVyaWMgQ2xvY2tOb3cs&#xD;&#xA;IENsb2NrTGFzdCwgRWxhcHNlZCwgQ28yWm9uZTIsIFN0YXJ0dXAsIFNlZWRlZA0KTnVtZXJp&#xD;&#xA;YyBTcFNhdCwgU3BPY2MsIFNwQ28yLCBGYW5QY3QsIFNhbmUsIFdhcm0NCk51bWVyaWMgRGF5&#xD;&#xA;bGlnaHQsIE5vaXNlLCBPY2N1cGllZCwgRGVtYW5kLCBUYXJnZXQNCk51bWVyaWMgRmFuT24s&#xD;&#xA;IE91dGRvb3IsIFJldEFpciwgTWl4ZWQsIFN1cHBseSwgRGFtcGVyLCBGbG93DQpOdW1lcmlj&#xD;&#xA;IENvb2xWLCBIZWF0ViwgRmRwLCBEaXJ0eUZsdCwgTW9kZU51bSwgQWxhcm1Pbg0KTnVtZXJp&#xD;&#xA;YyBab25lMk9jYywgVGVtcDEsIFRlbXAyLCBIdW0xLCBIdW0yDQpOdW1lcmljIEh2YWNMZCwg&#xD;&#xA;TGlnaHRMZCwgU21hbGxMZCwgRXZMZCwgU29sYXJMZCwgTG9hZFN1bQ0KU3RyaW5nIE1vZGVU&#xD;&#xA;ZXh0DQoNCicgLS0tLSBUaW1lIG9mIGRheSwgZGF5bGlnaHQsIG9jY3VwYW5jeSAtLS0tLS0t&#xD;&#xA;LS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCicgSE9EIGlzIHRoZSBkZWNpbWFs&#xD;&#xA;IGhvdXIuIFdlZWtkYXkgaXMgMSBmb3IgU3VuZGF5IGFuZCA3IGZvciBTYXR1cmRheS4NCkRh&#xD;&#xA;eWxpZ2h0ID0gTWF4aW11bSAoMCwgMSAtIEFicyAoSE9EIC0gMTMpIC8gNikNCk5vaXNlID0g&#xD;&#xA;UmFuZG9tIChTZWNvbmQpIC8gMzI3NjcgLSAwLjUNCk9jY3VwaWVkID0gMA0KSWYgV2Vla2Rh&#xD;&#xA;eSA+PSAyIGFuZCBXZWVrZGF5IDw9IDYgYW5kIEhPRCA+PSA3IGFuZCBIT0QgPCAxOSB0aGVu&#xD;&#xA;IE9jY3VwaWVkID0gMQ0KDQonIC0tLS0gSW5wdXRzLCBsaW1pdGVkIHRvIGEgc2Vuc2libGUg&#xD;&#xA;cmFuZ2UgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCicgQW4gb3Bl&#xD;&#xA;cmF0b3Igb3IgYSBSRVNUIGNsaWVudCBjYW4gd3JpdGUgYW55IG51bWJlciB0byBhIHNldHBv&#xD;&#xA;aW50LCBpbmNsdWRpbmcgYQ0KJyB2YWx1ZSB0aGF0IGlzIG5vdCBhIG51bWJlci4gRWFjaCBp&#xD;&#xA;bnB1dCBpcyBjb3BpZWQgaW50byBhIGxvY2FsIHRoYXQgc3RhcnRzIGF0DQonIGEgc2FmZSBk&#xD;&#xA;ZWZhdWx0IGFuZCBvbmx5IHRha2VzIHRoZSBpbnB1dCB3aGVuIGl0IGlzIGluc2lkZSB0aGUg&#xD;&#xA;cmFuZ2UuIEEgdmFsdWUNCicgdGhhdCBpcyBub3QgYSBudW1iZXIgZmFpbHMgZXZlcnkgY29t&#xD;&#xA;cGFyaXNvbiwgc28gdGhlIGRlZmF1bHQgc3RheXMuDQpTcFNhdCA9IDE1DQpJZiBTdXBwbHlU&#xD;&#xA;ZW1wU3AgPj0gNSBhbmQgU3VwcGx5VGVtcFNwIDw9IDM1IHRoZW4gU3BTYXQgPSBTdXBwbHlU&#xD;&#xA;ZW1wU3ANCklmIFN1cHBseVRlbXBTcCA8IDUgdGhlbiBTcFNhdCA9IDUNCklmIFN1cHBseVRl&#xD;&#xA;bXBTcCA+IDM1IHRoZW4gU3BTYXQgPSAzNQ0KU3BPY2MgPSAyMQ0KSWYgT2NjVGVtcFNwID49&#xD;&#xA;IDE1IGFuZCBPY2NUZW1wU3AgPD0gMjggdGhlbiBTcE9jYyA9IE9jY1RlbXBTcA0KSWYgT2Nj&#xD;&#xA;VGVtcFNwIDwgMTUgdGhlbiBTcE9jYyA9IDE1DQpJZiBPY2NUZW1wU3AgPiAyOCB0aGVuIFNw&#xD;&#xA;T2NjID0gMjgNClNwQ28yID0gODAwDQpJZiBDbzJTcCA+PSA0MDAgYW5kIENvMlNwIDw9IDIw&#xD;&#xA;MDAgdGhlbiBTcENvMiA9IENvMlNwDQpJZiBDbzJTcCA8IDQwMCB0aGVuIFNwQ28yID0gNDAw&#xD;&#xA;DQpJZiBDbzJTcCA+IDIwMDAgdGhlbiBTcENvMiA9IDIwMDANCkZhblBjdCA9IDANCklmIEZh&#xD;&#xA;bkNtZCA+IDAgYW5kIEZhbkNtZCA8PSAxMDAgdGhlbiBGYW5QY3QgPSBGYW5DbWQNCklmIEZh&#xD;&#xA;bkNtZCA+IDEwMCB0aGVuIEZhblBjdCA9IDEwMA0KDQonID09PT09PT09PT09PT09PT09PT09&#xD;&#xA;PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09&#xD;&#xA;PT0NCicgQUhVLTEgKG1pbmltdW0gdmlhYmxlIHBhcnQpDQonID09PT09PT09PT09PT09PT09&#xD;&#xA;PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09&#xD;&#xA;PT09PT0NCg0KJyBGYW4uIFRoZSBwcm9ncmFtIHJlYWRzIHRoZSBjb21tYW5kIGFuZCBuZXZl&#xD;&#xA;ciB3cml0ZXMgaXQuDQpGYW5PbiA9IDANCklmIEZhblN0YXJ0ID0gMSBhbmQgRmFuUGN0ID4g&#xD;&#xA;NSB0aGVuIEZhbk9uID0gMQ0KRmFuU3RhdHVzID0gRmFuT24NClJldHVybkZhbkNtZCA9IE1h&#xD;&#xA;eGltdW0gKDAsIEZhblBjdCAtIDUpDQoNCicgUHJlc3N1cmUgYW5kIGZsb3cgZm9sbG93IHRo&#xD;&#xA;ZSBmYW4uIEZvcmNpbmcgdGhlIGZhbiBjb21tYW5kIG1vdmVzIGJvdGguDQpGbG93ID0gRmFu&#xD;&#xA;T24gKiAoRmFuUGN0ICogNDIgKyBOb2lzZSAqIDEwKQ0KU3VwcGx5UHJlcyA9IEZhbk9uICog&#xD;&#xA;KEZhblBjdCAqIDMuMyArIE5vaXNlKQ0KU3VwcGx5RmxvdyA9IEZsb3cNCg0KJyBBaXIgdGVt&#xD;&#xA;cGVyYXR1cmVzLiBNaXhlZCBhaXIgaXMgdGhlIGRhbXBlci13ZWlnaHRlZCBibGVuZCBvZiBv&#xD;&#xA;dXRkb29yIGFuZCByZXR1cm4uDQpPdXRkb29yID0gNSArIDEwICogTWF4aW11bSAoMCwgMSAt&#xD;&#xA;IEFicyAoSE9EIC0gMTUpIC8gMTApICsgTm9pc2UNClJldEFpciA9IFNwT2NjICsgMS41ICsg&#xD;&#xA;Tm9pc2UgKiAwLjQNCkRhbXBlciA9IE1heGltdW0gKDIwLCBNaW5pbXVtICgxMDAsIDI1ICsg&#xD;&#xA;T2NjdXBpZWQgKiAzNSAtIChTcENvMiAtIDY1MCkgKiAwLjA1KSkNCk1peGVkID0gKERhbXBl&#xD;&#xA;ciAvIDEwMCkgKiBPdXRkb29yICsgKDEgLSBEYW1wZXIgLyAxMDApICogUmV0QWlyDQpPdXRk&#xD;&#xA;b29yVGVtcCA9IE91dGRvb3INClJldHVyblRlbXAgPSBSZXRBaXINCkRhbXBlckNtZCA9IERh&#xD;&#xA;bXBlcg0KTWl4ZWRUZW1wID0gTWl4ZWQNCg0KJyBDb2lscyBkcml2ZSBzdXBwbHkgYWlyIHRv&#xD;&#xA;IHRoZSBzZXRwb2ludC4gVGhlIGNvb2xpbmcgY29pbCBjYW4gcmVtb3ZlIDEyIEsgYW5kDQon&#xD;&#xA;IHRoZSBoZWF0aW5nIGNvaWwgY2FuIGFkZCAxNSBLLiBTdXBwbHkgYWlyIGFwcHJvYWNoZXMg&#xD;&#xA;aXRzIHRhcmdldCBvdmVyIGEgZmV3DQonIGN5Y2xlcywgc28gYSBzZXRwb2ludCB3cml0ZSBz&#xD;&#xA;aG93cyBhcyBhIHZpc2libGUgc3dpbmcuDQpDb29sViA9IDANCkhlYXRWID0gMA0KVGFyZ2V0&#xD;&#xA;ID0gUmV0QWlyDQpJZiBGYW5PbiA9IDEgdGhlbg0KICBEZW1hbmQgPSBTcFNhdCAtIE1peGVk&#xD;&#xA;DQogIElmIERlbWFuZCA8IDAgdGhlbg0KICAgIENvb2xWID0gTWluaW11bSAoMTAwLCBBYnMg&#xD;&#xA;KERlbWFuZCkgKiAxMDAgLyAxMikgKiBDb29sRW5hYmxlDQogIEVsc2UNCiAgICBIZWF0ViA9&#xD;&#xA;IE1pbmltdW0gKDEwMCwgRGVtYW5kICogMTAwIC8gMTUpICogSGVhdEVuYWJsZQ0KICBFbmRp&#xD;&#xA;Zg0KICBUYXJnZXQgPSBNaXhlZCAtIChDb29sViAvIDEwMCkgKiAxMiArIChIZWF0ViAvIDEw&#xD;&#xA;MCkgKiAxNQ0KRW5kaWYNCicgU3RhcnQgdGhlIGxhZyBhdCBpdHMgdGFyZ2V0LCBzbyBhIHJl&#xD;&#xA;c3RhcnQgZG9lcyBub3Qgc2hvdyBzdXBwbHkgYWlyIGNsaW1iaW5nDQonIGZyb20gemVybyBh&#xD;&#xA;bmQgZGlwcGluZyB1bmRlciB0aGUgbG93IGFsYXJtIGxpbWl0Lg0KSWYgV2FybSA9IDAgdGhl&#xD;&#xA;biBTdXBwbHkgPSBUYXJnZXQNCldhcm0gPSAxDQpTdXBwbHkgPSBTdXBwbHkgKyAoVGFyZ2V0&#xD;&#xA;IC0gU3VwcGx5KSAqIDAuMw0KJyBSZXN0YXJ0IHRoZSBsYWcgZnJvbSByZXR1cm4gYWlyIGlm&#xD;&#xA;IGl0IGV2ZXIgaG9sZHMgYSB2YWx1ZSB0aGF0IGlzIG5vdCBhIG51bWJlci4NClNhbmUgPSAw&#xD;&#xA;DQpJZiBTdXBwbHkgPiAtNTAgYW5kIFN1cHBseSA8IDEwMCB0aGVuIFNhbmUgPSAxDQpJZiBT&#xD;&#xA;YW5lID0gMCB0aGVuIFN1cHBseSA9IFJldEFpcg0KQ29vbFZhbHZlID0gQ29vbFYNCkhlYXRW&#xD;&#xA;YWx2ZSA9IEhlYXRWDQpTdXBwbHlUZW1wID0gU3VwcGx5ICsgTm9pc2UgKiAwLjINCg0KJyBI&#xD;&#xA;dW1pZGl0eSwgQ08yIChsb3dlciB3aGVuIHRoZSBkYW1wZXIgb3BlbnMpLCBhbmQgdGhlIGZp&#xD;&#xA;bHRlci4NClN1cHBseUh1bSA9IDQyICsgT2NjdXBpZWQgKiAzICsgTm9pc2UNClJldHVybkh1&#xD;&#xA;bSA9IDQ4ICsgT2NjdXBpZWQgKiA0ICsgTm9pc2UNCkNvMkxldmVsID0gTWF4aW11bSAoNDAw&#xD;&#xA;LCBNaW5pbXVtICgxNTAwLCA0MzAgKyBPY2N1cGllZCAqICg1MjAgLSAoRGFtcGVyIC0gMjAp&#xD;&#xA;ICogNCkgKyBOb2lzZSAqIDUpKQ0KRmRwID0gNjAgKyBGbG93IC8gOTAgKyBOb2lzZQ0KRGly&#xD;&#xA;dHlGbHQgPSAwDQpJZiBGZHAgPiAyMDAgdGhlbiBEaXJ0eUZsdCA9IDENCkZpbHRlckRwID0g&#xD;&#xA;RmRwDQpGaWx0ZXJTdGF0dXMgPSBEaXJ0eUZsdA0KDQonIE9jY3VwYW5jeSBtb2RlLiAwIHVu&#xD;&#xA;b2NjdXBpZWQsIDEgb2NjdXBpZWQsIDIgc3RhbmRieSBhdCB3ZWVrZW5kcy4NCk1vZGVOdW0g&#xD;&#xA;PSAwDQpJZiBPY2N1cGllZCA9IDEgdGhlbiBNb2RlTnVtID0gMQ0KSWYgV2Vla2RheSA9IDEg&#xD;&#xA;b3IgV2Vla2RheSA9IDcgdGhlbiBNb2RlTnVtID0gMg0KT2NjTW9kZSA9IE1vZGVOdW0NCg0K&#xD;&#xA;JyBVbml0IG1vZGUuIDAgb2ZmLCAxIGhlYXRpbmcsIDIgY29vbGluZywgMyBlY29ub21pemVy&#xD;&#xA;Lg0KTW9kZU51bSA9IDANCk1vZGVUZXh0ID0gIk9mZiINCklmIEZhbk9uID0gMSB0aGVuDQog&#xD;&#xA;IE1vZGVOdW0gPSAzDQogIE1vZGVUZXh0ID0gIkVjb25vbWl6ZXIiDQogIElmIEhlYXRWID4g&#xD;&#xA;MCB0aGVuDQogICAgTW9kZU51bSA9IDENCiAgICBNb2RlVGV4dCA9ICJIZWF0aW5nIg0KICBF&#xD;&#xA;bmRpZg0KICBJZiBDb29sViA+IDAgdGhlbg0KICAgIE1vZGVOdW0gPSAyDQogICAgTW9kZVRl&#xD;&#xA;eHQgPSAiQ29vbGluZyINCiAgRW5kaWYNCkVuZGlmDQpVbml0TW9kZSA9IE1vZGVOdW0NClVu&#xD;&#xA;aXRTdGF0dXMgPSBNb2RlVGV4dA0KDQpBbGFybU9uID0gMA0KSWYgU3VwcGx5ID4gU3BTYXQg&#xD;&#xA;KyA1IG9yIERpcnR5Rmx0ID0gMSB0aGVuIEFsYXJtT24gPSAxDQpBbGFybUZsYWcgPSBBbGFy&#xD;&#xA;bU9uDQoNCicgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09&#xD;&#xA;PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQ0KJyBJb1QgU2Vuc29ycyAob3B0aW9u&#xD;&#xA;YWwpDQonID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09&#xD;&#xA;PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0NCg0KVGVtcDEgPSBTcE9jYyArIDAuOCAr&#xD;&#xA;IE5vaXNlICogMC40DQpIdW0xID0gNDYgKyBOb2lzZQ0KWjFPY2MgPSBPY2N1cGllZA0KWjFU&#xD;&#xA;ZW1wID0gVGVtcDENCloxSHVtID0gSHVtMQ0KWjFDbzIgPSBNYXhpbXVtICg0MjAsIDQzMCAr&#xD;&#xA;IE9jY3VwaWVkICogMzIwICsgTm9pc2UgKiA1KQ0KWjFMdXggPSBSb3VuZCAoRGF5bGlnaHQg&#xD;&#xA;KiA0MDAgKyBPY2N1cGllZCAqIDEyMCkNCloxU25kID0gMzUgKyBPY2N1cGllZCAqIDEwICsg&#xD;&#xA;Tm9pc2UNCloxUG0gPSBNYXhpbXVtICgyLCA4ICsgTm9pc2UpDQpaMUJhdCA9IDkyDQoNCicg&#xD;&#xA;Wm9uZSAyIGlzIHRoZSBtZWV0aW5nIHJvb21zLCBvY2N1cGllZCBpbiBhbHRlcm5hdGUgbWlu&#xD;&#xA;dXRlcy4NClpvbmUyT2NjID0gMA0KSWYgT2NjdXBpZWQgPSAxIGFuZCBNaW51dGUgTU9EIDIg&#xD;&#xA;PSAwIHRoZW4gWm9uZTJPY2MgPSAxDQpUZW1wMiA9IFNwT2NjICsgMS40ICsgTm9pc2UgKiAw&#xD;&#xA;LjQNCkh1bTIgPSA0NSArIE5vaXNlDQpaMk9jYyA9IFpvbmUyT2NjDQpaMlRlbXAgPSBUZW1w&#xD;&#xA;Mg0KWjJIdW0gPSBIdW0yDQonIENPMiBidWlsZHMgdXAgYW5kIGRlY2F5cyBvdmVyIGEgZmV3&#xD;&#xA;IG1pbnV0ZXMsIGl0IGRvZXMgbm90IHN0ZXAuDQpDbzJab25lMiA9IENvMlpvbmUyICsgKDQz&#xD;&#xA;MCArIFpvbmUyT2NjICogNTIwIC0gQ28yWm9uZTIpICogMC4wNQ0KWjJDbzIgPSBNYXhpbXVt&#xD;&#xA;ICg0MjAsIENvMlpvbmUyICsgTm9pc2UgKiA2KQ0KWjJMdXggPSBSb3VuZCAoRGF5bGlnaHQg&#xD;&#xA;KiA0MjAgKyBab25lMk9jYyAqIDE4MCkNCloyU25kID0gMzMgKyBab25lMk9jYyAqIDEyICsg&#xD;&#xA;Tm9pc2UNCloyUG0gPSBNYXhpbXVtICgyLCAxMSArIE5vaXNlKQ0KWjJCYXQgPSA4Nw0KDQon&#xD;&#xA;ID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09&#xD;&#xA;PT09PT09PT09PT09PT09PT09PT09PT0NCicgTG9hZHMgKG9wdGlvbmFsLCB0aGUgc291cmNl&#xD;&#xA;cyB0aGUgZW5lcmd5IG1ldGVycyBhY2N1bXVsYXRlKQ0KJyA9PT09PT09PT09PT09PT09PT09&#xD;&#xA;PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09&#xD;&#xA;PT09DQoNCkh2YWNMZCA9IFJvdW5kICgyMCArIChGYW5QY3QgLyAxMDApICogNjAgKiBGYW5P&#xD;&#xA;biArICgoQ29vbFYgKyBIZWF0VikgLyAxMDApICogODApDQpMaWdodExkID0gUm91bmQgKDEw&#xD;&#xA;ICsgT2NjdXBpZWQgKiAoNzAgLSBEYXlsaWdodCAqIDMwKSkNClNtYWxsTGQgPSBSb3VuZCAo&#xD;&#xA;NDAgKyBPY2N1cGllZCAqIDcwKQ0KRXZMZCA9IFJvdW5kICg1ICsgT2NjdXBpZWQgKiAyMCkN&#xD;&#xA;ClNvbGFyTGQgPSBSb3VuZCAoRGF5bGlnaHQgKiA5MCkNCkh2YWNLdyA9IEh2YWNMZA0KTGln&#xD;&#xA;aHRLdyA9IExpZ2h0TGQNClNtYWxsS3cgPSBTbWFsbExkDQpFdkt3ID0gRXZMZA0KU29sYXJL&#xD;&#xA;dyA9IFNvbGFyTGQNCldhdGVyRmxvdyA9IE1heGltdW0gKDAsIE9jY3VwaWVkICogMyArIE5v&#xD;&#xA;aXNlKQ0KR2FzRmxvdyA9IE1heGltdW0gKDAsIDAuNSArICgyMCAtIE91dGRvb3IpICogMC4w&#xD;&#xA;NSArIE5vaXNlICogMC4xKQ0KDQonID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09&#xD;&#xA;PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0NCicgU2l0ZSBT&#xD;&#xA;dW1tYXJ5IChvcHRpb25hbCkNCicgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09&#xD;&#xA;PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQ0KDQpMb2FkU3Vt&#xD;&#xA;ID0gSHZhY0xkICsgTGlnaHRMZCArIFNtYWxsTGQgKyBFdkxkDQpUb3RhbExvYWQgPSBMb2Fk&#xD;&#xA;U3VtDQpSZW5ld2FibGUgPSBTb2xhckxkDQpUb3RhbFV0aWxpdHkgPSBNYXhpbXVtICgwLCBM&#xD;&#xA;b2FkU3VtIC0gU29sYXJMZCkNCkNhcmJvbkludCA9IFJvdW5kICgyNTAgLSBEYXlsaWdodCAq&#xD;&#xA;IDEwMCArIE5vaXNlICogNSkNCk1lYW5UZW1wID0gKFRlbXAxICsgVGVtcDIpIC8gMg0KTWVh&#xD;&#xA;bkh1bSA9IChIdW0xICsgSHVtMikgLyAyDQpPY2Nab25lcyA9IE9jY3VwaWVkICsgWm9uZTJP&#xD;&#xA;Y2MNCkVuZXJneUludCA9IDExOCArIE5vaXNlDQoNCicgPT09PT09PT09PT09PT09PT09PT09&#xD;&#xA;PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09&#xD;&#xA;PQ0KJyBNZXRlciBjb3VudGVycyAob3B0aW9uYWwsIHRoZSB2YWx1ZXMgdGhlIGVuZXJneSBt&#xD;&#xA;ZXRlcnMgbW9uaXRvcikNCicgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09&#xD;&#xA;PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQ0KDQonIEEgY29uc3Vt&#xD;&#xA;cHRpb24gbW9uaXRvciByZWFkcyBhIHJ1bm5pbmcgdG90YWwsIHRoZSB3YXkgYSByZWFsIG1l&#xD;&#xA;dGVyIHJlcG9ydHMNCicga1doLCBhbmQgd29ya3Mgb3V0IHRoZSBjb25zdW1wdGlvbiBwZXIg&#xD;&#xA;aG91ciwgZGF5IGFuZCBtb250aCBpdHNlbGYuIEVhY2gNCicgY291bnRlciBhZGRzIHRoZSBs&#xD;&#xA;b2FkIHRpbWVzIHRoZSBzZWNvbmRzIHNpbmNlIHRoZSBwcmV2aW91cyBjeWNsZSwgdGFrZW4N&#xD;&#xA;CicgZnJvbSB0aGUgc2VydmVyIGNsb2NrLCBzbyB0aGUgdG90YWxzIGFyZSByaWdodCBmb3Ig&#xD;&#xA;YW55IFRhc2sgc2V0dGluZy4NCkNsb2NrTm93ID0gSG91ciAqIDM2MDAgKyBNaW51dGUgKiA2&#xD;&#xA;MCArIFNlY29uZA0KRWxhcHNlZCA9IENsb2NrTm93IC0gQ2xvY2tMYXN0DQpJZiBFbGFwc2Vk&#xD;&#xA;IDwgMCB0aGVuIEVsYXBzZWQgPSBFbGFwc2VkICsgODY0MDANCklmIEVsYXBzZWQgPiA2MCB0&#xD;&#xA;aGVuIEVsYXBzZWQgPSAwDQpDbG9ja0xhc3QgPSBDbG9ja05vdw0KDQonIEEgcHJvZ3JhbSBv&#xD;&#xA;dXRwdXQgaXMgbm90IGtlcHQgdGhyb3VnaCBhIHNlcnZlciByZXN0YXJ0LCBhbmQgYSBjb25z&#xD;&#xA;dW1wdGlvbg0KJyBtb25pdG9yIHN0b3BzIGFuZCBhc2tzIGZvciBjb25maXJtYXRpb24gd2hl&#xD;&#xA;biBpdHMgY291bnRlciBmYWxscy4gU28gYWZ0ZXIgYQ0KJyByZXN0YXJ0IHRoZSBjb3VudGVy&#xD;&#xA;cyBzdGF5IHVud3JpdHRlbiBmb3IgdGhyZWUgY3ljbGVzIHdoaWxlIHRoZSBiaW5kaW5ncyBj&#xD;&#xA;b21lDQonIHVwLCB0aGVuIGNhcnJ5IG9uIGZyb20gdGhlIGxhc3QgcmVhZGluZyBlYWNoIG1l&#xD;&#xA;dGVyIHN0aWxsIGhvbGRzLg0KSWYgU2VlZGVkID0gMCB0aGVuDQogIFN0YXJ0dXAgPSBTdGFy&#xD;&#xA;dHVwICsgMQ0KICBJZiBTdGFydHVwID49IDMgdGhlbg0KICAgIE1haW5Ld2ggPSBNYXhpbXVt&#xD;&#xA;ICgwLCBNYWluU2VlZCkNCiAgICBIdmFjS3doID0gTWF4aW11bSAoMCwgSHZhY1NlZWQpDQog&#xD;&#xA;ICAgTGlnaHRLd2ggPSBNYXhpbXVtICgwLCBMaWdodFNlZWQpDQogICAgU21hbGxLd2ggPSBN&#xD;&#xA;YXhpbXVtICgwLCBTbWFsbFNlZWQpDQogICAgRXZLd2ggPSBNYXhpbXVtICgwLCBFdlNlZWQp&#xD;&#xA;DQogICAgU29sYXJLd2ggPSBNYXhpbXVtICgwLCBTb2xhclNlZWQpDQogICAgV2F0ZXJNMyA9&#xD;&#xA;IE1heGltdW0gKDAsIFdhdGVyU2VlZCkNCiAgICBHYXNNMyA9IE1heGltdW0gKDAsIEdhc1Nl&#xD;&#xA;ZWQpDQogICAgU2VlZGVkID0gMQ0KICBFbmRpZg0KRW5kaWYNCg0KSWYgU2VlZGVkID0gMSB0&#xD;&#xA;aGVuDQogIE1haW5Ld2ggPSBNYWluS3doICsgTG9hZFN1bSAqIEVsYXBzZWQgLyAzNjAwDQog&#xD;&#xA;IEh2YWNLd2ggPSBIdmFjS3doICsgSHZhY0xkICogRWxhcHNlZCAvIDM2MDANCiAgTGlnaHRL&#xD;&#xA;d2ggPSBMaWdodEt3aCArIExpZ2h0TGQgKiBFbGFwc2VkIC8gMzYwMA0KICBTbWFsbEt3aCA9&#xD;&#xA;IFNtYWxsS3doICsgU21hbGxMZCAqIEVsYXBzZWQgLyAzNjAwDQogIEV2S3doID0gRXZLd2gg&#xD;&#xA;KyBFdkxkICogRWxhcHNlZCAvIDM2MDANCiAgU29sYXJLd2ggPSBTb2xhckt3aCArIFNvbGFy&#xD;&#xA;TGQgKiBFbGFwc2VkIC8gMzYwMA0KICBXYXRlck0zID0gV2F0ZXJNMyArIFdhdGVyRmxvdyAq&#xD;&#xA;IEVsYXBzZWQgLyAzNjAwDQogIEdhc00zID0gR2FzTTMgKyBHYXNGbG93ICogRWxhcHNlZCAv&#xD;&#xA;IDM2MDANCkVuZGlmDQo=&lt;/Code&gt;&#xA; &lt;ByteCode Version=&quot;1&quot;&gt;PjsgP6APP6EPP6IP0j47ID+jDz+kDz+lDz+mD9I+OyE/pw8/qA8/qQ8/qg/SPjshP6sPP6wP&#xD;&#xA;P60PP64P0j47IT+vDz+wDz+xDz+yD9I+OyE/sw8/tA8/tQ8/tg/SPjshP7cPP7gPP7kP0j49&#xD;&#xA;ECE/ug/SPjshP7sPP7wPP70PP74PP78PP8APP8EPP8IP0j47IT/DDz/EDz/FDz/GDz/HDz/I&#xD;&#xA;Dz/JDz/KD9I+OyE/yw8/zA8/zQ8/zg8/zw8/0A8/0Q/SPjshP9IPP9MPP9QPP9UP0j47IT/W&#xD;&#xA;Dz/XDz/YDz/ZD9I+OyE/2g8/2w8/3A8/3Q8/3g8/3w/SPjshP+APP+EP0j47ID/iDz/jDz/k&#xD;&#xA;Dz/lD9I+OyA/5g8/5w8/6A8/6Q/SPjs/AAA/AQA/AgA/AwA/BAA/BQDSPjs/BgA/BwA/CAA/&#xD;&#xA;CQA/CgA/CwDSPjs/DAA/DQA/DgA/DwA/EADSPjs/EQA/EgA/EwA/FAA/FQA/FgA/FwDSPjs/&#xD;&#xA;GAA/GQA/GgA/GwA/HAA/HQDSPjs/HgA/HwA/IAA/IQA/IgDSPjs/IwA/JAA/JQA/JgA/JwA/&#xD;&#xA;KADSPj0QPykA0qdICEIAAAAAVkIAAIA/XEgAVkfQAEIAAFBBSUIAAMBAST8MANKnVlxIJgXJ&#xD;&#xA;AElCAP7/RkIAAAA/Pw0A0qdCAAAAAD8OANK9CgAAAH9/f3EFzABCAAAAQGwFzABCAADAQHFH&#xD;&#xA;0ABCAADgQGlH0ABCAACYQadCAACAPz8OANKnQgAAcEE/BgDSvQgAAAB/cT+gD0IAAKBAbD+g&#xD;&#xA;D0IAAAxCpz+gDz8GANK9CgAAAGk/oA9CAACgQKdCAACgQD8GANK9CgAAAG4/oA9CAAAMQqdC&#xD;&#xA;AAAMQj8GANKnQgAAqEE/BwDSvQgAAAB/cT+iD0IAAHBBbD+iD0IAAOBBpz+iDz8HANK9CgAA&#xD;&#xA;AGk/og9CAABwQadCAABwQT8HANK9CgAAAG4/og9CAADgQadCAADgQT8HANKnQgAASEQ/CADS&#xD;&#xA;vQgAAAB/cT+hD0IAAMhDbD+hD0IAAPpEpz+hDz8IANK9CgAAAGk/oQ9CAADIQ6dCAADIQz8I&#xD;&#xA;ANK9CgAAAG4/oQ9CAAD6RKdCAAD6RD8IANKnQgAAAAA/CQDSvQgAAAB/bj+jD0IAAAAAbD+j&#xD;&#xA;D0IAAMhCpz+jDz8JANK9CgAAAG4/ow9CAADIQqdCAADIQj8JANKnQgAAAAA/EQDSvQoAAAB/&#xD;&#xA;ZD+kD0IAAIA/bj8JAEIAAKBAp0IAAIA/PxEA0qc/EQA/sQ/Sp0gIQgAAAABWPwkAQgAAoEBJ&#xD;&#xA;P7MP0qdYPxEAUFRYPwkAQgAAKEJYPw0AQgAAIEE/FwDSp1g/EQBQVFg/CQBCMzNTQD8NAD+t&#xD;&#xA;D9KnPxcAP64P0qdUVEIAAKBAWEIAACBBSAhCAAAAAFZCAACAP1xIAFZH0ABCAABwQUlCAAAg&#xD;&#xA;QUk/DQA/EgDSp1RUPwcAQgAAwD9YPw0AQs3MzD4/EwDSp0gIQgAAoEFIA0IAAMhCVlRCAADI&#xD;&#xA;QVg/DgBCAAAMQlhQVj8IAEIAgCJEQs3MTD1JST8WANKnVFhQXD8WAEIAAMhCPxIAWFBWQgAA&#xD;&#xA;gD9cPxYAQgAAyEI/EwA/FADSpz8SAD+nD9KnPxMAP6gP0qc/FgA/tg/Spz8UAD+pD9KnQgAA&#xD;&#xA;AAA/GADSp0IAAAAAPxkA0qc/EwA/EADSvpMAAABkPxEAQgAAgD/Sp1Y/BgA/FAA/DwDSvioA&#xD;&#xA;AABpPw8AQgAAAADSp1hIA0IAAMhCXFhIAD8PAElCAADIQkIAAEBBST+mDz8YANLAIwAAANKn&#xD;&#xA;WEgDQgAAyEJcWD8PAEIAAMhCQgAAcEFJP6UPPxkA0sHSp1RWPxQAWFBcPxgAQgAAyEJCAABA&#xD;&#xA;QVhQXD8ZAEIAAMhCQgAAcEE/EADSwdK9CAAAAGQ/CwBCAAAAAKc/EAA/FQDSp0IAAIA/PwsA&#xD;&#xA;0qdUPxUAWFBWPxAAPxUAQpqZmT4/FQDSp0IAAAAAPwoA0r0KAAAAf24/FQBRQgAASEJpPxUA&#xD;&#xA;QgAAyEKnQgAAgD8/CgDSvQgAAABkPwoAQgAAAACnPxMAPxUA0qc/GAA/tQ/Spz8ZAD+0D9Kn&#xD;&#xA;VD8VAFg/DQBCzcxMPj+qD9KnVFRCAAAoQlg/DgBCAABAQD8NAD+rD9KnVFRCAABAQlg/DgBC&#xD;&#xA;AACAQD8NAD+sD9KnSAhCAADIQ0gDQgCAu0RUVEIAANdDWD8OAFBWQgAAAkRYUFY/FgBCAACg&#xD;&#xA;QUIAAIBAWD8NAEIAAKBASUk/rw/Sp1RUQgAAcEJcPxcAQgAAtEI/DQA/GgDSp0IAAAAAPxsA&#xD;&#xA;0r0KAAAAbj8aAEIAAEhDp0IAAIA/PxsA0qc/GgA/sA/Spz8bAD+yD9KnQgAAAAA/HADSvQoA&#xD;&#xA;AABkPw4AQgAAgD+nQgAAgD8/HADSvQoAAACBZAXMAEIAAIA/ZAXMAEIAAOBAp0IAAABAPxwA&#xD;&#xA;0qc/HAA/tw/Sp0IAAAAAPxwA0qdDT2ZmAD8pANK+cAAAAGQ/EQBCAACAP9KnQgAAQEA/HADS&#xD;&#xA;p0NFY29ub21pemVyAD8pANK+GwAAAG4/GQBCAAAAANKnQgAAgD8/HADSp0NIZWF0aW5nAD8p&#xD;&#xA;ANLB0r4bAAAAbj8YAEIAAAAA0qdCAAAAQD8cANKnQ0Nvb2xpbmcAPykA0sHSwdKnPxwAP7gP&#xD;&#xA;0qc/KQA/ug/Sp0IAAAAAPx0A0r0KAAAAgW4/FQBUPwYAQgAAoEBkPxsAQgAAgD+nQgAAgD8/&#xD;&#xA;HQDSpz8dAD+5D9KnVFQ/BwBCzcxMP1g/DQBCzczMPj8fANKnVEIAADhCPw0APyEA0qc/DgA/&#xD;&#xA;wQ/Spz8fAD+7D9KnPyEAP7wP0qdICEIAANJDVFRCAADXQ1g/DgBCAACgQ1g/DQBCAACgQEk/&#xD;&#xA;vQ/Sp0gMVFg/DABCAADIQ1g/DgBCAADwQkk/vg/Sp1RUQgAADEJYPw4AQgAAIEE/DQA/vw/S&#xD;&#xA;p0gIQgAAAEBUQgAAAEE/DQBJP8AP0qdCAAC4Qj/CD9KnQgAAAAA/HgDSvQoAAAB/ZD8OAEIA&#xD;&#xA;AIA/ZF8FygBCAAAAQEIAAAAAp0IAAIA/Px4A0qdUVD8HAEIzM7M/WD8NAELNzMw+PyAA0qdU&#xD;&#xA;QgAANEI/DQA/IgDSpz8eAD/JD9KnPyAAP8MP0qc/IgA/xA/Sp1Q/AwBYUFZUQgAA10NYPx4A&#xD;&#xA;QgAAAkQ/AwBCzcxMPT8DANKnSAhCAADSQ1Q/AwBYPw0AQgAAwEBJP8UP0qdIDFRYPwwAQgAA&#xD;&#xA;0kNYPx4AQgAANENJP8YP0qdUVEIAAARCWD8eAEIAAEBBPw0AP8cP0qdICEIAAABAVEIAADBB&#xD;&#xA;Pw0AST/ID9KnQgAArkI/yg/Sp0gMVFRCAACgQVhYUFw/CQBCAADIQkIAAHBCPxEAWFBcUFQ/&#xD;&#xA;GAA/GQBCAADIQkIAAKBCST8jANKnSAxUQgAAIEFYPw4AUFZCAACMQlg/DABCAADwQUk/JADS&#xD;&#xA;p0gMVEIAACBCWD8OAEIAAIxCST8lANKnSAxUQgAAoEBYPw4AQgAAoEFJPyYA0qdIDFg/DABC&#xD;&#xA;AAC0Qkk/JwDSpz8jAD/LD9KnPyQAP8wP0qc/JQA/zQ/Spz8mAD/OD9KnPycAP88P0qdICEIA&#xD;&#xA;AAAAVFg/DgBCAABAQD8NAEk/0A/Sp0gIQgAAAABUVEIAAAA/WFBWQgAAoEE/EgBCzcxMPVg/&#xD;&#xA;DQBCzczMPUk/0Q/Sp1RUVD8jAD8kAD8lAD8mAD8oANKnPygAP9IP0qc/JwA/1A/Sp0gIQgAA&#xD;&#xA;AABWPygAPycAST/TD9KnSAxUVkIAAHpDWD8MAEIAAMhCWD8NAEIAAKBAST/VD9KnXFBUPx8A&#xD;&#xA;PyAAQgAAAEA/1g/Sp1xQVD8hAD8iAEIAAABAP9cP0qdUPw4APx4AP9gP0qdUQgAA7EI/DQA/&#xD;&#xA;2Q/Sp1RUWAXLAEIAAGFFWAXKAEIAAHBCBckAPwAA0qdWPwAAPwEAPwIA0r0OAAAAaT8CAEIA&#xD;&#xA;AAAAp1Q/AgBCAMCoRz8CANK9CgAAAG4/AgBCAABwQqdCAAAAAD8CANKnPwAAPwEA0r6sAAAA&#xD;&#xA;ZD8FAEIAAAAA0qdUPwQAQgAAgD8/BADSvo0AAABxPwQAQgAAQEDSp0gIQgAAAAA/4g9JP9oP&#xD;&#xA;0qdICEIAAAAAP+MPST/bD9KnSAhCAAAAAD/kD0k/3A/Sp0gIQgAAAAA/5Q9JP90P0qdICEIA&#xD;&#xA;AAAAP+YPST/eD9KnSAhCAAAAAD/nD0k/3w/Sp0gIQgAAAAA/6A9JP+AP0qdICEIAAAAAP+kP&#xD;&#xA;ST/hD9KnQgAAgD8/BQDSwdLB0r6zAAAAZD8FAEIAAIA/0qdUP9oPXFg/KAA/AgBCAABhRT/a&#xD;&#xA;D9KnVD/bD1xYPyMAPwIAQgAAYUU/2w/Sp1Q/3A9cWD8kAD8CAEIAAGFFP9wP0qdUP90PXFg/&#xD;&#xA;JQA/AgBCAABhRT/dD9KnVD/eD1xYPyYAPwIAQgAAYUU/3g/Sp1Q/3w9cWD8nAD8CAEIAAGFF&#xD;&#xA;P98P0qdUP+APXFg/0A8/AgBCAABhRT/gD9KnVD/hD1xYP9EPPwIAQgAAYUU/4Q/SwdLT&lt;/ByteCode&gt;&#xA; &lt;LocalVars Count=&quot;42&quot; Version=&quot;1&quot;&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;9&quot; Id=&quot;0&quot; Length=&quot;4&quot; LineNumber=&quot;46&quot; Name=&quot;ClockNow&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;19&quot; Id=&quot;1&quot; Length=&quot;4&quot; LineNumber=&quot;46&quot; Name=&quot;ClockLast&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;30&quot; Id=&quot;2&quot; Length=&quot;4&quot; LineNumber=&quot;46&quot; Name=&quot;Elapsed&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;39&quot; Id=&quot;3&quot; Length=&quot;4&quot; LineNumber=&quot;46&quot; Name=&quot;Co2Zone2&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;49&quot; Id=&quot;4&quot; Length=&quot;4&quot; LineNumber=&quot;46&quot; Name=&quot;Startup&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;58&quot; Id=&quot;5&quot; Length=&quot;4&quot; LineNumber=&quot;46&quot; Name=&quot;Seeded&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;9&quot; Id=&quot;6&quot; Length=&quot;4&quot; LineNumber=&quot;47&quot; Name=&quot;SpSat&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;16&quot; Id=&quot;7&quot; Length=&quot;4&quot; LineNumber=&quot;47&quot; Name=&quot;SpOcc&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;23&quot; Id=&quot;8&quot; Length=&quot;4&quot; LineNumber=&quot;47&quot; Name=&quot;SpCo2&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;30&quot; Id=&quot;9&quot; Length=&quot;4&quot; LineNumber=&quot;47&quot; Name=&quot;FanPct&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;38&quot; Id=&quot;10&quot; Length=&quot;4&quot; LineNumber=&quot;47&quot; Name=&quot;Sane&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;44&quot; Id=&quot;11&quot; Length=&quot;4&quot; LineNumber=&quot;47&quot; Name=&quot;Warm&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;9&quot; Id=&quot;12&quot; Length=&quot;4&quot; LineNumber=&quot;48&quot; Name=&quot;Daylight&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;19&quot; Id=&quot;13&quot; Length=&quot;4&quot; LineNumber=&quot;48&quot; Name=&quot;Noise&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;26&quot; Id=&quot;14&quot; Length=&quot;4&quot; LineNumber=&quot;48&quot; Name=&quot;Occupied&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;36&quot; Id=&quot;15&quot; Length=&quot;4&quot; LineNumber=&quot;48&quot; Name=&quot;Demand&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;44&quot; Id=&quot;16&quot; Length=&quot;4&quot; LineNumber=&quot;48&quot; Name=&quot;Target&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;9&quot; Id=&quot;17&quot; Length=&quot;4&quot; LineNumber=&quot;49&quot; Name=&quot;FanOn&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;16&quot; Id=&quot;18&quot; Length=&quot;4&quot; LineNumber=&quot;49&quot; Name=&quot;Outdoor&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;25&quot; Id=&quot;19&quot; Length=&quot;4&quot; LineNumber=&quot;49&quot; Name=&quot;RetAir&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;33&quot; Id=&quot;20&quot; Length=&quot;4&quot; LineNumber=&quot;49&quot; Name=&quot;Mixed&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;40&quot; Id=&quot;21&quot; Length=&quot;4&quot; LineNumber=&quot;49&quot; Name=&quot;Supply&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;48&quot; Id=&quot;22&quot; Length=&quot;4&quot; LineNumber=&quot;49&quot; Name=&quot;Damper&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;56&quot; Id=&quot;23&quot; Length=&quot;4&quot; LineNumber=&quot;49&quot; Name=&quot;Flow&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;9&quot; Id=&quot;24&quot; Length=&quot;4&quot; LineNumber=&quot;50&quot; Name=&quot;CoolV&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;16&quot; Id=&quot;25&quot; Length=&quot;4&quot; LineNumber=&quot;50&quot; Name=&quot;HeatV&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;23&quot; Id=&quot;26&quot; Length=&quot;4&quot; LineNumber=&quot;50&quot; Name=&quot;Fdp&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;28&quot; Id=&quot;27&quot; Length=&quot;4&quot; LineNumber=&quot;50&quot; Name=&quot;DirtyFlt&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;38&quot; Id=&quot;28&quot; Length=&quot;4&quot; LineNumber=&quot;50&quot; Name=&quot;ModeNum&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;47&quot; Id=&quot;29&quot; Length=&quot;4&quot; LineNumber=&quot;50&quot; Name=&quot;AlarmOn&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;9&quot; Id=&quot;30&quot; Length=&quot;4&quot; LineNumber=&quot;51&quot; Name=&quot;Zone2Occ&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;19&quot; Id=&quot;31&quot; Length=&quot;4&quot; LineNumber=&quot;51&quot; Name=&quot;Temp1&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;26&quot; Id=&quot;32&quot; Length=&quot;4&quot; LineNumber=&quot;51&quot; Name=&quot;Temp2&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;33&quot; Id=&quot;33&quot; Length=&quot;4&quot; LineNumber=&quot;51&quot; Name=&quot;Hum1&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;39&quot; Id=&quot;34&quot; Length=&quot;4&quot; LineNumber=&quot;51&quot; Name=&quot;Hum2&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;9&quot; Id=&quot;35&quot; Length=&quot;4&quot; LineNumber=&quot;52&quot; Name=&quot;HvacLd&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;17&quot; Id=&quot;36&quot; Length=&quot;4&quot; LineNumber=&quot;52&quot; Name=&quot;LightLd&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;26&quot; Id=&quot;37&quot; Length=&quot;4&quot; LineNumber=&quot;52&quot; Name=&quot;SmallLd&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;35&quot; Id=&quot;38&quot; Length=&quot;4&quot; LineNumber=&quot;52&quot; Name=&quot;EvLd&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;41&quot; Id=&quot;39&quot; Length=&quot;4&quot; LineNumber=&quot;52&quot; Name=&quot;SolarLd&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;50&quot; Id=&quot;40&quot; Length=&quot;4&quot; LineNumber=&quot;52&quot; Name=&quot;LoadSum&quot; StringLength=&quot;4&quot; SubType=&quot;0&quot; Type=&quot;59&quot; Version=&quot;1&quot;/&gt;&#xA;  &lt;LocalVar ArraySize=&quot;0&quot; ColumnNumber=&quot;8&quot; Id=&quot;41&quot; Length=&quot;17&quot; LineNumber=&quot;53&quot; Name=&quot;ModeText&quot; StringLength=&quot;17&quot; SubType=&quot;0&quot; Type=&quot;61&quot; Version=&quot;1&quot;/&gt;&#xA; &lt;/LocalVars&gt;&#xA; &lt;BindingVars Count=&quot;74&quot; Version=&quot;1&quot;&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;15&quot; ComlType=&quot;2&quot; Id=&quot;4000&quot; Length=&quot;4&quot; LineNumber=&quot;17&quot; Name=&quot;SupplyTempSp&quot; StringLength=&quot;4&quot; SubType=&quot;32&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;29&quot; ComlType=&quot;2&quot; Id=&quot;4001&quot; Length=&quot;4&quot; LineNumber=&quot;17&quot; Name=&quot;Co2Sp&quot; StringLength=&quot;4&quot; SubType=&quot;32&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;36&quot; ComlType=&quot;2&quot; Id=&quot;4002&quot; Length=&quot;4&quot; LineNumber=&quot;17&quot; Name=&quot;OccTempSp&quot; StringLength=&quot;4&quot; SubType=&quot;32&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;15&quot; ComlType=&quot;2&quot; Id=&quot;4003&quot; Length=&quot;4&quot; LineNumber=&quot;18&quot; Name=&quot;FanCmd&quot; StringLength=&quot;4&quot; SubType=&quot;32&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;23&quot; ComlType=&quot;2&quot; Id=&quot;4004&quot; Length=&quot;4&quot; LineNumber=&quot;18&quot; Name=&quot;FanStart&quot; StringLength=&quot;4&quot; SubType=&quot;32&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;33&quot; ComlType=&quot;2&quot; Id=&quot;4005&quot; Length=&quot;4&quot; LineNumber=&quot;18&quot; Name=&quot;HeatEnable&quot; StringLength=&quot;4&quot; SubType=&quot;32&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;45&quot; ComlType=&quot;2&quot; Id=&quot;4006&quot; Length=&quot;4&quot; LineNumber=&quot;18&quot; Name=&quot;CoolEnable&quot; StringLength=&quot;4&quot; SubType=&quot;32&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;16&quot; ComlType=&quot;2&quot; Id=&quot;4007&quot; Length=&quot;4&quot; LineNumber=&quot;21&quot; Name=&quot;OutdoorTemp&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;29&quot; ComlType=&quot;2&quot; Id=&quot;4008&quot; Length=&quot;4&quot; LineNumber=&quot;21&quot; Name=&quot;ReturnTemp&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;41&quot; ComlType=&quot;2&quot; Id=&quot;4009&quot; Length=&quot;4&quot; LineNumber=&quot;21&quot; Name=&quot;MixedTemp&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;52&quot; ComlType=&quot;2&quot; Id=&quot;4010&quot; Length=&quot;4&quot; LineNumber=&quot;21&quot; Name=&quot;SupplyTemp&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;16&quot; ComlType=&quot;2&quot; Id=&quot;4011&quot; Length=&quot;4&quot; LineNumber=&quot;22&quot; Name=&quot;SupplyHum&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;27&quot; ComlType=&quot;2&quot; Id=&quot;4012&quot; Length=&quot;4&quot; LineNumber=&quot;22&quot; Name=&quot;ReturnHum&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;38&quot; ComlType=&quot;2&quot; Id=&quot;4013&quot; Length=&quot;4&quot; LineNumber=&quot;22&quot; Name=&quot;SupplyPres&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;50&quot; ComlType=&quot;2&quot; Id=&quot;4014&quot; Length=&quot;4&quot; LineNumber=&quot;22&quot; Name=&quot;SupplyFlow&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;16&quot; ComlType=&quot;2&quot; Id=&quot;4015&quot; Length=&quot;4&quot; LineNumber=&quot;23&quot; Name=&quot;Co2Level&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;26&quot; ComlType=&quot;2&quot; Id=&quot;4016&quot; Length=&quot;4&quot; LineNumber=&quot;23&quot; Name=&quot;FilterDp&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;36&quot; ComlType=&quot;2&quot; Id=&quot;4017&quot; Length=&quot;4&quot; LineNumber=&quot;23&quot; Name=&quot;FanStatus&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;47&quot; ComlType=&quot;2&quot; Id=&quot;4018&quot; Length=&quot;4&quot; LineNumber=&quot;23&quot; Name=&quot;FilterStatus&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;16&quot; ComlType=&quot;2&quot; Id=&quot;4019&quot; Length=&quot;4&quot; LineNumber=&quot;24&quot; Name=&quot;ReturnFanCmd&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;30&quot; ComlType=&quot;2&quot; Id=&quot;4020&quot; Length=&quot;4&quot; LineNumber=&quot;24&quot; Name=&quot;HeatValve&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;41&quot; ComlType=&quot;2&quot; Id=&quot;4021&quot; Length=&quot;4&quot; LineNumber=&quot;24&quot; Name=&quot;CoolValve&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;52&quot; ComlType=&quot;2&quot; Id=&quot;4022&quot; Length=&quot;4&quot; LineNumber=&quot;24&quot; Name=&quot;DamperCmd&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;16&quot; ComlType=&quot;2&quot; Id=&quot;4023&quot; Length=&quot;4&quot; LineNumber=&quot;25&quot; Name=&quot;OccMode&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;25&quot; ComlType=&quot;2&quot; Id=&quot;4024&quot; Length=&quot;4&quot; LineNumber=&quot;25&quot; Name=&quot;UnitMode&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;35&quot; ComlType=&quot;2&quot; Id=&quot;4025&quot; Length=&quot;4&quot; LineNumber=&quot;25&quot; Name=&quot;AlarmFlag&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;15&quot; ComlType=&quot;2&quot; Id=&quot;4026&quot; Length=&quot;17&quot; LineNumber=&quot;26&quot; Name=&quot;UnitStatus&quot; StringLength=&quot;17&quot; SubType=&quot;33&quot; Type=&quot;61&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;/&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;16&quot; ComlType=&quot;2&quot; Id=&quot;4027&quot; Length=&quot;4&quot; LineNumber=&quot;29&quot; Name=&quot;Z1Temp&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;24&quot; ComlType=&quot;2&quot; Id=&quot;4028&quot; Length=&quot;4&quot; LineNumber=&quot;29&quot; Name=&quot;Z1Hum&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;31&quot; ComlType=&quot;2&quot; Id=&quot;4029&quot; Length=&quot;4&quot; LineNumber=&quot;29&quot; Name=&quot;Z1Co2&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;38&quot; ComlType=&quot;2&quot; Id=&quot;4030&quot; Length=&quot;4&quot; LineNumber=&quot;29&quot; Name=&quot;Z1Lux&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;45&quot; ComlType=&quot;2&quot; Id=&quot;4031&quot; Length=&quot;4&quot; LineNumber=&quot;29&quot; Name=&quot;Z1Snd&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;52&quot; ComlType=&quot;2&quot; Id=&quot;4032&quot; Length=&quot;4&quot; LineNumber=&quot;29&quot; Name=&quot;Z1Pm&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;58&quot; ComlType=&quot;2&quot; Id=&quot;4033&quot; Length=&quot;4&quot; LineNumber=&quot;29&quot; Name=&quot;Z1Occ&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;65&quot; ComlType=&quot;2&quot; Id=&quot;4034&quot; Length=&quot;4&quot; LineNumber=&quot;29&quot; Name=&quot;Z1Bat&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;16&quot; ComlType=&quot;2&quot; Id=&quot;4035&quot; Length=&quot;4&quot; LineNumber=&quot;30&quot; Name=&quot;Z2Temp&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;24&quot; ComlType=&quot;2&quot; Id=&quot;4036&quot; Length=&quot;4&quot; LineNumber=&quot;30&quot; Name=&quot;Z2Hum&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;31&quot; ComlType=&quot;2&quot; Id=&quot;4037&quot; Length=&quot;4&quot; LineNumber=&quot;30&quot; Name=&quot;Z2Co2&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;38&quot; ComlType=&quot;2&quot; Id=&quot;4038&quot; Length=&quot;4&quot; LineNumber=&quot;30&quot; Name=&quot;Z2Lux&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;45&quot; ComlType=&quot;2&quot; Id=&quot;4039&quot; Length=&quot;4&quot; LineNumber=&quot;30&quot; Name=&quot;Z2Snd&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;52&quot; ComlType=&quot;2&quot; Id=&quot;4040&quot; Length=&quot;4&quot; LineNumber=&quot;30&quot; Name=&quot;Z2Pm&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;58&quot; ComlType=&quot;2&quot; Id=&quot;4041&quot; Length=&quot;4&quot; LineNumber=&quot;30&quot; Name=&quot;Z2Occ&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;65&quot; ComlType=&quot;2&quot; Id=&quot;4042&quot; Length=&quot;4&quot; LineNumber=&quot;30&quot; Name=&quot;Z2Bat&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;16&quot; ComlType=&quot;2&quot; Id=&quot;4043&quot; Length=&quot;4&quot; LineNumber=&quot;33&quot; Name=&quot;HvacKw&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;24&quot; ComlType=&quot;2&quot; Id=&quot;4044&quot; Length=&quot;4&quot; LineNumber=&quot;33&quot; Name=&quot;LightKw&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;33&quot; ComlType=&quot;2&quot; Id=&quot;4045&quot; Length=&quot;4&quot; LineNumber=&quot;33&quot; Name=&quot;SmallKw&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;42&quot; ComlType=&quot;2&quot; Id=&quot;4046&quot; Length=&quot;4&quot; LineNumber=&quot;33&quot; Name=&quot;EvKw&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;48&quot; ComlType=&quot;2&quot; Id=&quot;4047&quot; Length=&quot;4&quot; LineNumber=&quot;33&quot; Name=&quot;SolarKw&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;57&quot; ComlType=&quot;2&quot; Id=&quot;4048&quot; Length=&quot;4&quot; LineNumber=&quot;33&quot; Name=&quot;WaterFlow&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;68&quot; ComlType=&quot;2&quot; Id=&quot;4049&quot; Length=&quot;4&quot; LineNumber=&quot;33&quot; Name=&quot;GasFlow&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;16&quot; ComlType=&quot;2&quot; Id=&quot;4050&quot; Length=&quot;4&quot; LineNumber=&quot;34&quot; Name=&quot;TotalLoad&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;27&quot; ComlType=&quot;2&quot; Id=&quot;4051&quot; Length=&quot;4&quot; LineNumber=&quot;34&quot; Name=&quot;TotalUtility&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;41&quot; ComlType=&quot;2&quot; Id=&quot;4052&quot; Length=&quot;4&quot; LineNumber=&quot;34&quot; Name=&quot;Renewable&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;52&quot; ComlType=&quot;2&quot; Id=&quot;4053&quot; Length=&quot;4&quot; LineNumber=&quot;34&quot; Name=&quot;CarbonInt&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;16&quot; ComlType=&quot;2&quot; Id=&quot;4054&quot; Length=&quot;4&quot; LineNumber=&quot;35&quot; Name=&quot;MeanTemp&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;26&quot; ComlType=&quot;2&quot; Id=&quot;4055&quot; Length=&quot;4&quot; LineNumber=&quot;35&quot; Name=&quot;MeanHum&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;35&quot; ComlType=&quot;2&quot; Id=&quot;4056&quot; Length=&quot;4&quot; LineNumber=&quot;35&quot; Name=&quot;OccZones&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;45&quot; ComlType=&quot;2&quot; Id=&quot;4057&quot; Length=&quot;4&quot; LineNumber=&quot;35&quot; Name=&quot;EnergyInt&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;16&quot; ComlType=&quot;2&quot; Id=&quot;4058&quot; Length=&quot;4&quot; LineNumber=&quot;38&quot; Name=&quot;MainKwh&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;25&quot; ComlType=&quot;2&quot; Id=&quot;4059&quot; Length=&quot;4&quot; LineNumber=&quot;38&quot; Name=&quot;HvacKwh&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;34&quot; ComlType=&quot;2&quot; Id=&quot;4060&quot; Length=&quot;4&quot; LineNumber=&quot;38&quot; Name=&quot;LightKwh&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;44&quot; ComlType=&quot;2&quot; Id=&quot;4061&quot; Length=&quot;4&quot; LineNumber=&quot;38&quot; Name=&quot;SmallKwh&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;54&quot; ComlType=&quot;2&quot; Id=&quot;4062&quot; Length=&quot;4&quot; LineNumber=&quot;38&quot; Name=&quot;EvKwh&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;61&quot; ComlType=&quot;2&quot; Id=&quot;4063&quot; Length=&quot;4&quot; LineNumber=&quot;38&quot; Name=&quot;SolarKwh&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;16&quot; ComlType=&quot;2&quot; Id=&quot;4064&quot; Length=&quot;4&quot; LineNumber=&quot;39&quot; Name=&quot;WaterM3&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;25&quot; ComlType=&quot;2&quot; Id=&quot;4065&quot; Length=&quot;4&quot; LineNumber=&quot;39&quot; Name=&quot;GasM3&quot; StringLength=&quot;4&quot; SubType=&quot;33&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;15&quot; ComlType=&quot;2&quot; Id=&quot;4066&quot; Length=&quot;4&quot; LineNumber=&quot;42&quot; Name=&quot;MainSeed&quot; StringLength=&quot;4&quot; SubType=&quot;32&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;25&quot; ComlType=&quot;2&quot; Id=&quot;4067&quot; Length=&quot;4&quot; LineNumber=&quot;42&quot; Name=&quot;HvacSeed&quot; StringLength=&quot;4&quot; SubType=&quot;32&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;35&quot; ComlType=&quot;2&quot; Id=&quot;4068&quot; Length=&quot;4&quot; LineNumber=&quot;42&quot; Name=&quot;LightSeed&quot; StringLength=&quot;4&quot; SubType=&quot;32&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;46&quot; ComlType=&quot;2&quot; Id=&quot;4069&quot; Length=&quot;4&quot; LineNumber=&quot;42&quot; Name=&quot;SmallSeed&quot; StringLength=&quot;4&quot; SubType=&quot;32&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;15&quot; ComlType=&quot;2&quot; Id=&quot;4070&quot; Length=&quot;4&quot; LineNumber=&quot;43&quot; Name=&quot;EvSeed&quot; StringLength=&quot;4&quot; SubType=&quot;32&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;23&quot; ComlType=&quot;2&quot; Id=&quot;4071&quot; Length=&quot;4&quot; LineNumber=&quot;43&quot; Name=&quot;SolarSeed&quot; StringLength=&quot;4&quot; SubType=&quot;32&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;34&quot; ComlType=&quot;2&quot; Id=&quot;4072&quot; Length=&quot;4&quot; LineNumber=&quot;43&quot; Name=&quot;WaterSeed&quot; StringLength=&quot;4&quot; SubType=&quot;32&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA;  &lt;BindingVar ArraySize=&quot;0&quot; ColumnNumber=&quot;45&quot; ComlType=&quot;2&quot; Id=&quot;4073&quot; Length=&quot;4&quot; LineNumber=&quot;43&quot; Name=&quot;GasSeed&quot; StringLength=&quot;4&quot; SubType=&quot;32&quot; Type=&quot;59&quot; Unit=&quot;65537&quot; UnitPrefix=&quot;0&quot; Version=&quot;2&quot;&gt;&#xA;   &lt;InitialValue Version=&quot;1&quot;&gt;0&lt;/InitialValue&gt;&#xA;  &lt;/BindingVar&gt;&#xA; &lt;/BindingVars&gt;&#xA; &lt;PublicVars Count=&quot;0&quot; Version=&quot;1&quot;/&gt;&#xA; &lt;FunctionVars Count=&quot;0&quot; Version=&quot;1&quot;/&gt;&#xA; &lt;XmlNodeVars Count=&quot;0&quot; Version=&quot;1&quot;/&gt;&#xA; &lt;ObjectVars Count=&quot;0&quot; Version=&quot;1&quot;/&gt;&#xA; &lt;Labels Count=&quot;0&quot; Version=&quot;1&quot;/&gt;&#xA; &lt;WebServiceVars Count=&quot;0&quot; Version=&quot;1&quot;/&gt;&#xA; &lt;BufferedVars Count=&quot;0&quot; Version=&quot;1&quot;/&gt;&#xA; &lt;DataFileVars Count=&quot;0&quot; Version=&quot;1&quot;/&gt;&#xA; &lt;TrendLogVars Count=&quot;0&quot; Version=&quot;1&quot;/&gt;&#xA;&lt;/PEObject&gt;&#xA;"/>
+          </Parameter>
+        </PropertyGroup>
+      </PropertyTab>
+      <PropertyTab Name = "InVarTab">
+        <PropertyGroup Name = "InVarGroup">
+          <Variable Name                  = "SupplyTempSp"
+                    DisplayName           = "SupplyTempSp"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "Application"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Sys"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "0"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "Co2Sp"
+                    DisplayName           = "Co2Sp"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "Application"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Sys"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "0"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "OccTempSp"
+                    DisplayName           = "OccTempSp"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "Application"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Sys"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "0"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "FanCmd"
+                    DisplayName           = "FanCmd"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "Application"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Sys"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "0"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "FanStart"
+                    DisplayName           = "FanStart"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "Application"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Sys"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "0"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "HeatEnable"
+                    DisplayName           = "HeatEnable"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "Application"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Sys"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "0"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "CoolEnable"
+                    DisplayName           = "CoolEnable"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "Application"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Sys"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "0"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "MainSeed"
+                    DisplayName           = "MainSeed"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "Application"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Sys"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "0"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "HvacSeed"
+                    DisplayName           = "HvacSeed"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "Application"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Sys"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "0"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "LightSeed"
+                    DisplayName           = "LightSeed"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "Application"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Sys"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "0"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "SmallSeed"
+                    DisplayName           = "SmallSeed"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "Application"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Sys"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "0"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "EvSeed"
+                    DisplayName           = "EvSeed"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "Application"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Sys"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "0"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "SolarSeed"
+                    DisplayName           = "SolarSeed"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "Application"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Sys"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "0"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "WaterSeed"
+                    DisplayName           = "WaterSeed"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "Application"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Sys"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "0"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "GasSeed"
+                    DisplayName           = "GasSeed"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "Application"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Sys"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "0"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+        </PropertyGroup>
+      </PropertyTab>
+      <PropertyTab Name = "OutVarTab">
+        <PropertyGroup Name = "OutVarGroup">
+          <Variable Name                  = "OutdoorTemp"
+                    DisplayName           = "OutdoorTemp"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "ReturnTemp"
+                    DisplayName           = "ReturnTemp"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "MixedTemp"
+                    DisplayName           = "MixedTemp"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "SupplyTemp"
+                    DisplayName           = "SupplyTemp"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "SupplyHum"
+                    DisplayName           = "SupplyHum"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "ReturnHum"
+                    DisplayName           = "ReturnHum"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "SupplyPres"
+                    DisplayName           = "SupplyPres"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "SupplyFlow"
+                    DisplayName           = "SupplyFlow"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "Co2Level"
+                    DisplayName           = "Co2Level"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "FilterDp"
+                    DisplayName           = "FilterDp"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "FanStatus"
+                    DisplayName           = "FanStatus"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "FilterStatus"
+                    DisplayName           = "FilterStatus"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "ReturnFanCmd"
+                    DisplayName           = "ReturnFanCmd"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "HeatValve"
+                    DisplayName           = "HeatValve"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "CoolValve"
+                    DisplayName           = "CoolValve"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "DamperCmd"
+                    DisplayName           = "DamperCmd"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "OccMode"
+                    DisplayName           = "OccMode"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "UnitMode"
+                    DisplayName           = "UnitMode"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "AlarmFlag"
+                    DisplayName           = "AlarmFlag"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "UnitStatus"
+                    DisplayName           = "UnitStatus"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.String"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "6" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "Z1Temp"
+                    DisplayName           = "Z1Temp"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "Z1Hum"
+                    DisplayName           = "Z1Hum"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "Z1Co2"
+                    DisplayName           = "Z1Co2"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "Z1Lux"
+                    DisplayName           = "Z1Lux"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "Z1Snd"
+                    DisplayName           = "Z1Snd"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "Z1Pm"
+                    DisplayName           = "Z1Pm"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "Z1Occ"
+                    DisplayName           = "Z1Occ"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "Z1Bat"
+                    DisplayName           = "Z1Bat"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "Z2Temp"
+                    DisplayName           = "Z2Temp"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "Z2Hum"
+                    DisplayName           = "Z2Hum"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "Z2Co2"
+                    DisplayName           = "Z2Co2"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "Z2Lux"
+                    DisplayName           = "Z2Lux"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "Z2Snd"
+                    DisplayName           = "Z2Snd"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "Z2Pm"
+                    DisplayName           = "Z2Pm"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "Z2Occ"
+                    DisplayName           = "Z2Occ"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "Z2Bat"
+                    DisplayName           = "Z2Bat"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "HvacKw"
+                    DisplayName           = "HvacKw"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "LightKw"
+                    DisplayName           = "LightKw"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "SmallKw"
+                    DisplayName           = "SmallKw"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "EvKw"
+                    DisplayName           = "EvKw"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "SolarKw"
+                    DisplayName           = "SolarKw"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "WaterFlow"
+                    DisplayName           = "WaterFlow"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "GasFlow"
+                    DisplayName           = "GasFlow"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "TotalLoad"
+                    DisplayName           = "TotalLoad"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "TotalUtility"
+                    DisplayName           = "TotalUtility"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "Renewable"
+                    DisplayName           = "Renewable"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "CarbonInt"
+                    DisplayName           = "CarbonInt"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "MeanTemp"
+                    DisplayName           = "MeanTemp"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "MeanHum"
+                    DisplayName           = "MeanHum"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "OccZones"
+                    DisplayName           = "OccZones"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "EnergyInt"
+                    DisplayName           = "EnergyInt"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "MainKwh"
+                    DisplayName           = "MainKwh"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "HvacKwh"
+                    DisplayName           = "HvacKwh"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "LightKwh"
+                    DisplayName           = "LightKwh"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "SmallKwh"
+                    DisplayName           = "SmallKwh"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "EvKwh"
+                    DisplayName           = "EvKwh"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "SolarKwh"
+                    DisplayName           = "SolarKwh"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "WaterM3"
+                    DisplayName           = "WaterM3"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+          <Variable Name                  = "GasM3"
+                    DisplayName           = "GasM3"
+                    Description           = ""
+                    Visibility            = "Normal"
+                    Optional              = "0"
+                    VariableReference     = "No"
+                    ReadOnly              = "0"
+                    Static                = "0"
+                    Scope                 = "Srv"
+                    Copy                  = "1"
+                    Nullable              = "1"
+                    ObjectFilter          = ""
+                    >
+              <Type Configurable = "No" Value = "system.pt.Float"/>
+              <Unit Configurable = "No" Value = "0x10001"/>
+              <InitReference/>
+              <Runtime Nullable = "1">
+                <ReadOnly    Configurable = "No" Value = "1"/>
+                <RetainLevel Configurable = "No" Value = "No"/>
+                <Forceable   Configurable = "No" Value = "1"/>
+                <InitValue   DataType = "4" Null="1"/>
+              </Runtime>
+          </Variable>
+        </PropertyGroup>
+      </PropertyTab>
+
+
+    </ObjectType>
+
+  </Types>
+<ExportedObjects>
+  <OI DESCR="Demo objects for the REST API starter pack examples. Generic, not a production demo." NAME="REST API Examples" TYPE="system.base.Folder">
+    <OI DESCR="Example air handling unit for the REST API examples." NAME="AHU-1" TYPE="system.base.Folder">
+      <OI DESCR="Measured input values." NAME="Sensors" TYPE="system.base.Folder">
+        <OI DESCR="Supply air temperature, deg C." NAME="Supply Air Temperature" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="SupplyTemp" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Return air temperature, deg C." NAME="Return Air Temperature" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="ReturnTemp" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Outdoor air temperature, deg C." NAME="Outdoor Air Temperature" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="OutdoorTemp" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Mixed air temperature, deg C." NAME="Mixed Air Temperature" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="MixedTemp" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Supply air relative humidity, percent." NAME="Supply Air Humidity" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="SupplyHum" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Return air relative humidity, percent." NAME="Return Air Humidity" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="ReturnHum" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Supply duct static pressure, Pa." NAME="Supply Air Pressure" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="SupplyPres" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Supply air flow, cubic meters per hour." NAME="Supply Air Flow" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="SupplyFlow" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Return air CO2 concentration, ppm." NAME="CO2 Level" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="Co2Level" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Pressure drop across the filter, Pa." NAME="Filter Differential Pressure" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="FilterDp" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Supply fan run status, 0 stopped, 1 running." NAME="Supply Fan Status" TYPE="server.point.BV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="FanStatus" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Filter status, 0 clean, 1 dirty." NAME="Filter Status" TYPE="server.point.BV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="FilterStatus" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+      </OI>
+      <OI DESCR="Operator and control setpoints." NAME="Setpoints" TYPE="system.base.Folder">
+        <OI DESCR="Supply air temperature setpoint, deg C." NAME="Supply Air Temperature Setpoint" TYPE="server.point.AV">
+          <PI Name="Value" Value="15"/>
+        </OI>
+        <OI DESCR="Supply duct static pressure setpoint, Pa. Not used by the simulation." NAME="Supply Air Pressure Setpoint" TYPE="server.point.AV">
+          <PI Name="Value" Value="250"/>
+        </OI>
+        <OI DESCR="CO2 setpoint for demand control ventilation, ppm." NAME="CO2 Setpoint" TYPE="server.point.AV">
+          <PI Name="Value" Value="800"/>
+        </OI>
+        <OI DESCR="Occupied zone temperature setpoint, deg C." NAME="Occupied Temperature Setpoint" TYPE="server.point.AV">
+          <PI Name="Value" Value="21"/>
+        </OI>
+      </OI>
+      <OI DESCR="Control outputs and enables." NAME="Commands" TYPE="system.base.Folder">
+        <OI DESCR="Supply fan speed command, percent. Operator set, read by the simulation." NAME="Supply Fan Speed Command" TYPE="server.point.AV">
+          <PI Name="Value" Value="75"/>
+        </OI>
+        <OI DESCR="Return fan speed command, percent." NAME="Return Fan Speed Command" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="ReturnFanCmd" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Heating coil valve command, percent open." NAME="Heating Valve Command" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="HeatValve" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Cooling coil valve command, percent open." NAME="Cooling Valve Command" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="CoolValve" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Outdoor air damper command, percent open." NAME="Outdoor Air Damper Command" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="DamperCmd" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Supply fan start command, 0 stop, 1 start." NAME="Supply Fan Start Stop" TYPE="server.point.BV">
+          <PI Name="Value" Value="1"/>
+        </OI>
+        <OI DESCR="Heating enable, 0 disabled, 1 enabled." NAME="Heating Enable" TYPE="server.point.BV">
+          <PI Name="Value" Value="1"/>
+        </OI>
+        <OI DESCR="Cooling enable, 0 disabled, 1 enabled." NAME="Cooling Enable" TYPE="server.point.BV">
+          <PI Name="Value" Value="1"/>
+        </OI>
+      </OI>
+      <OI DESCR="Unit mode and status." NAME="Status" TYPE="system.base.Folder">
+        <OI DESCR="Occupancy mode, 0 unoccupied, 1 occupied, 2 standby." NAME="Occupancy Mode" TYPE="server.point.IV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="OccMode" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Unit mode, 0 off, 1 heating, 2 cooling, 3 economizer." NAME="Unit Mode" TYPE="server.point.IV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="UnitMode" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Unit status text." NAME="Unit Status" TYPE="server.point.SV">
+          <PI Name="Value" Null="1">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="UnitStatus" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Any active unit alarm, 0 normal, 1 in alarm." NAME="In Alarm" TYPE="server.point.BV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="AlarmFlag" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+      </OI>
+      <OI DESCR="Example change-of-value trend logs for the trend log examples." NAME="Trends" TYPE="system.base.Folder">
+        <OI DESCR="Change-of-value trend log of Sensors/Supply Air Temperature, logged on a change of 0.5 deg C." NAME="Supply Air Temperature Trend" TYPE="trend.TLogChangeOfValue">
+          <PI Name="Enabled" Value="1"/>
+          <PI Name="LogPoint">
+            <Reference DeltaFilter="0" Object="../../Sensors/Supply Air Temperature" Property="Value" Retransmit="0" TransferRate="10"/>
+          </PI>
+          <PI Name="LogSize" Value="1680"/>
+        </OI>
+        <OI DESCR="Change-of-value trend log of Commands/Supply Fan Speed Command, logged on a change of 0.5 percent." NAME="Supply Fan Speed Trend" TYPE="trend.TLogChangeOfValue">
+          <PI Name="Enabled" Value="1"/>
+          <PI Name="LogPoint">
+            <Reference DeltaFilter="0" Object="../../Commands/Supply Fan Speed Command" Property="Value" Retransmit="0" TransferRate="10"/>
+          </PI>
+          <PI Name="LogSize" Value="1680"/>
+        </OI>
+      </OI>
+      <OI DESCR="Example alarms on the AHU-1 points." NAME="Alarms" TYPE="system.base.Folder">
+        <OI DESCR="Out of range alarm on Sensors/Supply Air Temperature, above 25 or below 5 deg C." NAME="High Supply Air Temperature" TYPE="alarm.OutOfRangeAlarm">
+          <PI Name="Deadband" Value="1"/>
+          <PI Name="HighLimit" Value="25"/>
+          <PI Name="HighLimitMessage" Value="Supply air temperature high"/>
+          <PI Name="HighLimitPriority" Value="100"/>
+          <PI Name="LowLimit" Value="5"/>
+          <PI Name="LowLimitMessage" Value="Supply air temperature low"/>
+          <PI Name="LowLimitPriority" Value="100"/>
+          <PI Name="MonitoredVariable">
+            <Reference DeltaFilter="0" Object="../../Sensors/Supply Air Temperature" Property="Value" Retransmit="0" TransferRate="10"/>
+          </PI>
+          <PI Name="ResetMessage" Value="Supply air temperature normal"/>
+          <PI Name="ResetPriority" Value="100"/>
+          <PI Name="TimeDelayToOffNormal" Value="15"/>
+        </OI>
+        <OI DESCR="Change of state alarm on Sensors/Filter Status, in alarm when the value is 1." NAME="Dirty Filter" TYPE="alarm.ChangeOfStateAlarm">
+          <PI Name="AlarmMessage" Value="Filter dirty, replace the filter"/>
+          <PI Name="AlarmPriority" Value="150"/>
+          <PI Name="MonitoredVariable">
+            <Reference DeltaFilter="0" Object="../../Sensors/Filter Status" Property="Value" Retransmit="0" TransferRate="10"/>
+          </PI>
+          <PI Name="ResetMessage" Value="Filter normal"/>
+          <PI Name="ResetPriority" Value="150"/>
+        </OI>
+        <OI DESCR="Change of state alarm on Sensors/Supply Fan Status, in alarm when the status is 0 for 15 seconds. Shunted while Commands/Supply Fan Start Stop is 0." NAME="Supply Fan Failure" TYPE="alarm.ChangeOfStateAlarm">
+          <PI Name="AlarmMessage" Value="Supply fan failed to start"/>
+          <PI Name="AlarmPriority" Value="100"/>
+          <PI Name="InvertShuntValue1" Value="1"/>
+          <PI Name="MonitoredVariable">
+            <Reference DeltaFilter="0" Object="../../Sensors/Supply Fan Status" Property="Value" Retransmit="0" TransferRate="10"/>
+          </PI>
+          <PI Name="ResetMessage" Value="Supply fan running"/>
+          <PI Name="ResetPriority" Value="100"/>
+          <PI Name="ShuntPoint">
+            <Reference DeltaFilter="0" Object="../../Commands/Supply Fan Start Stop" Property="Value" Retransmit="0" TransferRate="10"/>
+          </PI>
+          <PI Name="StateValue" Value="0"/>
+          <PI Name="TimeDelayToOffNormal" Value="15"/>
+        </OI>
+      </OI>
+    </OI>
+    <OI DESCR="Building simulation. Drives the demo points and makes them react to setpoint writes and forces." NAME="Simulation" TYPE="udt.ormkshtjxx7urja5hyjohscwjm.zjqgbmvoysaf4svfovi2uwfaejrfwjgr">
+      <PI Name="Co2Sp">
+        <Reference DeltaFilter="0" Object="../AHU-1/Setpoints/CO2 Setpoint" Property="Value" Retransmit="0" TransferRate="10"/>
+      </PI>
+      <PI Name="CoolEnable">
+        <Reference DeltaFilter="0" Object="../AHU-1/Commands/Cooling Enable" Property="Value" Retransmit="0" TransferRate="10"/>
+      </PI>
+      <PI Name="EvSeed">
+        <Reference DeltaFilter="0" Object="../Energy Meters/EV Charging" Property="MonitoredValue" Retransmit="0" TransferRate="10"/>
+      </PI>
+      <PI Name="FanCmd">
+        <Reference DeltaFilter="0" Object="../AHU-1/Commands/Supply Fan Speed Command" Property="Value" Retransmit="0" TransferRate="10"/>
+      </PI>
+      <PI Name="FanStart">
+        <Reference DeltaFilter="0" Object="../AHU-1/Commands/Supply Fan Start Stop" Property="Value" Retransmit="0" TransferRate="10"/>
+      </PI>
+      <PI Name="GasSeed">
+        <Reference DeltaFilter="0" Object="../Energy Meters/Gas" Property="MonitoredValue" Retransmit="0" TransferRate="10"/>
+      </PI>
+      <PI Name="HeatEnable">
+        <Reference DeltaFilter="0" Object="../AHU-1/Commands/Heating Enable" Property="Value" Retransmit="0" TransferRate="10"/>
+      </PI>
+      <PI Name="HvacSeed">
+        <Reference DeltaFilter="0" Object="../Energy Meters/HVAC" Property="MonitoredValue" Retransmit="0" TransferRate="10"/>
+      </PI>
+      <PI Name="LightSeed">
+        <Reference DeltaFilter="0" Object="../Energy Meters/Lighting" Property="MonitoredValue" Retransmit="0" TransferRate="10"/>
+      </PI>
+      <PI Name="MainSeed">
+        <Reference DeltaFilter="0" Object="../Energy Meters/Main Incomer" Property="MonitoredValue" Retransmit="0" TransferRate="10"/>
+      </PI>
+      <PI Name="OccTempSp">
+        <Reference DeltaFilter="0" Object="../AHU-1/Setpoints/Occupied Temperature Setpoint" Property="Value" Retransmit="0" TransferRate="10"/>
+      </PI>
+      <PI Name="SmallSeed">
+        <Reference DeltaFilter="0" Object="../Energy Meters/Small Power" Property="MonitoredValue" Retransmit="0" TransferRate="10"/>
+      </PI>
+      <PI Name="SolarSeed">
+        <Reference DeltaFilter="0" Object="../Energy Meters/Solar PV" Property="MonitoredValue" Retransmit="0" TransferRate="10"/>
+      </PI>
+      <PI Name="SupplyTempSp">
+        <Reference DeltaFilter="0" Object="../AHU-1/Setpoints/Supply Air Temperature Setpoint" Property="Value" Retransmit="0" TransferRate="10"/>
+      </PI>
+      <PI Name="Task">
+        <Reference DeltaFilter="0" Locked="1" Object="~/System/Tasks/Task 4" Retransmit="0" TransferRate="10"/>
+      </PI>
+      <PI Name="WaterSeed">
+        <Reference DeltaFilter="0" Object="../Energy Meters/Water" Property="MonitoredValue" Retransmit="0" TransferRate="10"/>
+      </PI>
+    </OI>
+    <OI DESCR="Example energy and utility meters, modeled as consumption monitors. Each monitors a running counter from the Simulation program." NAME="Energy Meters" TYPE="system.base.Folder">
+      <OI DESCR="Electric vehicle charging energy, kWh." NAME="EV Charging" TYPE="meter.MeterObject">
+        <PI Name="Interval" Value="900000"/>
+        <PI Name="Max" Value="2000000"/>
+        <PI Name="MonitoredVariable">
+          <Reference DeltaFilter="0" Object="../../Simulation" Property="EvKwh" Retransmit="0" TransferRate="10"/>
+        </PI>
+        <PI Name="UpdateRate" Value="60"/>
+        <OI NAME="Trend Log" TYPE="trend.TLog" declared="1" hidden="1">
+          <PI Name="Enabled" Value="1"/>
+          <PI Name="Interval" Value="900000"/>
+          <PI Name="LogArray" Unit="0x30A0002"/>
+          <PI Name="LogPoint">
+            <Reference DeltaFilter="0" Object=".." Property="Value" Retransmit="0" TransferRate="10"/>
+          </PI>
+          <PI Name="LogSize" Value="50000"/>
+        </OI>
+      </OI>
+      <OI DESCR="Natural gas consumption, cubic meters." NAME="Gas" TYPE="meter.MeterObject">
+        <PI Name="Interval" Value="3600000"/>
+        <PI Name="Max" Value="500000"/>
+        <PI Name="MonitoredVariable">
+          <Reference DeltaFilter="0" Object="../../Simulation" Property="GasM3" Retransmit="0" TransferRate="10"/>
+        </PI>
+        <PI Name="UpdateRate" Value="300"/>
+        <OI NAME="Trend Log" TYPE="trend.TLog" declared="1" hidden="1">
+          <PI Name="Enabled" Value="1"/>
+          <PI Name="Interval" Value="3600000"/>
+          <PI Name="LogArray" Unit="0x30A0002"/>
+          <PI Name="LogPoint">
+            <Reference DeltaFilter="0" Object=".." Property="Value" Retransmit="0" TransferRate="10"/>
+          </PI>
+          <PI Name="LogSize" Value="50000"/>
+        </OI>
+      </OI>
+      <OI DESCR="HVAC electrical energy, kWh." NAME="HVAC" TYPE="meter.MeterObject">
+        <PI Name="Interval" Value="900000"/>
+        <PI Name="Max" Value="5000000"/>
+        <PI Name="MonitoredVariable">
+          <Reference DeltaFilter="0" Object="../../Simulation" Property="HvacKwh" Retransmit="0" TransferRate="10"/>
+        </PI>
+        <PI Name="UpdateRate" Value="60"/>
+        <OI NAME="Trend Log" TYPE="trend.TLog" declared="1" hidden="1">
+          <PI Name="Enabled" Value="1"/>
+          <PI Name="Interval" Value="900000"/>
+          <PI Name="LogArray" Unit="0x30A0002"/>
+          <PI Name="LogPoint">
+            <Reference DeltaFilter="0" Object=".." Property="Value" Retransmit="0" TransferRate="10"/>
+          </PI>
+          <PI Name="LogSize" Value="50000"/>
+        </OI>
+      </OI>
+      <OI DESCR="Lighting electrical energy, kWh." NAME="Lighting" TYPE="meter.MeterObject">
+        <PI Name="Interval" Value="900000"/>
+        <PI Name="Max" Value="2000000"/>
+        <PI Name="MonitoredVariable">
+          <Reference DeltaFilter="0" Object="../../Simulation" Property="LightKwh" Retransmit="0" TransferRate="10"/>
+        </PI>
+        <PI Name="UpdateRate" Value="60"/>
+        <OI NAME="Trend Log" TYPE="trend.TLog" declared="1" hidden="1">
+          <PI Name="Enabled" Value="1"/>
+          <PI Name="Interval" Value="900000"/>
+          <PI Name="LogArray" Unit="0x30A0002"/>
+          <PI Name="LogPoint">
+            <Reference DeltaFilter="0" Object=".." Property="Value" Retransmit="0" TransferRate="10"/>
+          </PI>
+          <PI Name="LogSize" Value="50000"/>
+        </OI>
+      </OI>
+      <OI DESCR="Whole-building electrical energy, kWh." NAME="Main Incomer" TYPE="meter.MeterObject">
+        <PI Name="Interval" Value="900000"/>
+        <PI Name="Max" Value="10000000"/>
+        <PI Name="MonitoredVariable">
+          <Reference DeltaFilter="0" Object="../../Simulation" Property="MainKwh" Retransmit="0" TransferRate="10"/>
+        </PI>
+        <PI Name="UpdateRate" Value="60"/>
+        <OI NAME="Trend Log" TYPE="trend.TLog" declared="1" hidden="1">
+          <PI Name="Enabled" Value="1"/>
+          <PI Name="Interval" Value="900000"/>
+          <PI Name="LogArray" Unit="0x30A0002"/>
+          <PI Name="LogPoint">
+            <Reference DeltaFilter="0" Object=".." Property="Value" Retransmit="0" TransferRate="10"/>
+          </PI>
+          <PI Name="LogSize" Value="50000"/>
+        </OI>
+      </OI>
+      <OI DESCR="Small power and receptacle energy, kWh." NAME="Small Power" TYPE="meter.MeterObject">
+        <PI Name="Interval" Value="900000"/>
+        <PI Name="Max" Value="2000000"/>
+        <PI Name="MonitoredVariable">
+          <Reference DeltaFilter="0" Object="../../Simulation" Property="SmallKwh" Retransmit="0" TransferRate="10"/>
+        </PI>
+        <PI Name="UpdateRate" Value="60"/>
+        <OI NAME="Trend Log" TYPE="trend.TLog" declared="1" hidden="1">
+          <PI Name="Enabled" Value="1"/>
+          <PI Name="Interval" Value="900000"/>
+          <PI Name="LogArray" Unit="0x30A0002"/>
+          <PI Name="LogPoint">
+            <Reference DeltaFilter="0" Object=".." Property="Value" Retransmit="0" TransferRate="10"/>
+          </PI>
+          <PI Name="LogSize" Value="50000"/>
+        </OI>
+      </OI>
+      <OI DESCR="Rooftop solar generation, kWh." NAME="Solar PV" TYPE="meter.MeterObject">
+        <PI Name="Interval" Value="900000"/>
+        <PI Name="Max" Value="3000000"/>
+        <PI Name="MonitoredVariable">
+          <Reference DeltaFilter="0" Object="../../Simulation" Property="SolarKwh" Retransmit="0" TransferRate="10"/>
+        </PI>
+        <PI Name="UpdateRate" Value="60"/>
+        <OI NAME="Trend Log" TYPE="trend.TLog" declared="1" hidden="1">
+          <PI Name="Enabled" Value="1"/>
+          <PI Name="Interval" Value="900000"/>
+          <PI Name="LogArray" Unit="0x30A0002"/>
+          <PI Name="LogPoint">
+            <Reference DeltaFilter="0" Object=".." Property="Value" Retransmit="0" TransferRate="10"/>
+          </PI>
+          <PI Name="LogSize" Value="50000"/>
+        </OI>
+      </OI>
+      <OI DESCR="Domestic water consumption, cubic meters." NAME="Water" TYPE="meter.MeterObject">
+        <PI Name="Interval" Value="3600000"/>
+        <PI Name="Max" Value="500000"/>
+        <PI Name="MonitoredVariable">
+          <Reference DeltaFilter="0" Object="../../Simulation" Property="WaterM3" Retransmit="0" TransferRate="10"/>
+        </PI>
+        <PI Name="UpdateRate" Value="300"/>
+        <OI NAME="Trend Log" TYPE="trend.TLog" declared="1" hidden="1">
+          <PI Name="Enabled" Value="1"/>
+          <PI Name="Interval" Value="3600000"/>
+          <PI Name="LogArray" Unit="0x30A0002"/>
+          <PI Name="LogPoint">
+            <Reference DeltaFilter="0" Object=".." Property="Value" Retransmit="0" TransferRate="10"/>
+          </PI>
+          <PI Name="LogSize" Value="50000"/>
+        </OI>
+      </OI>
+    </OI>
+    <OI DESCR="Example wireless environmental sensors, by zone." NAME="IoT Sensors" TYPE="system.base.Folder">
+      <OI DESCR="Open-plan zone, north." NAME="Zone 1" TYPE="system.base.Folder">
+        <OI DESCR="Zone air temperature, deg C." NAME="Temperature" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="Z1Temp" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Zone relative humidity, percent." NAME="Humidity" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="Z1Hum" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Zone CO2 concentration, ppm." NAME="CO2" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="Z1Co2" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Zone light level, lux." NAME="Illuminance" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="Z1Lux" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Zone sound level, dBA." NAME="Sound Level" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="Z1Snd" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Fine particulate matter, micrograms per cubic meter." NAME="PM2.5" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="Z1Pm" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Zone occupancy, 0 vacant, 1 occupied." NAME="Occupancy" TYPE="server.point.BV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="Z1Occ" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Sensor battery level, percent." NAME="Battery Level" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="Z1Bat" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+      </OI>
+      <OI DESCR="Meeting rooms, south." NAME="Zone 2" TYPE="system.base.Folder">
+        <OI DESCR="Zone air temperature, deg C." NAME="Temperature" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="Z2Temp" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Zone relative humidity, percent." NAME="Humidity" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="Z2Hum" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Zone CO2 concentration, ppm." NAME="CO2" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="Z2Co2" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Zone light level, lux." NAME="Illuminance" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="Z2Lux" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Zone sound level, dBA." NAME="Sound Level" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="Z2Snd" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Fine particulate matter, micrograms per cubic meter." NAME="PM2.5" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="Z2Pm" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Zone occupancy, 0 vacant, 1 occupied." NAME="Occupancy" TYPE="server.point.BV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="Z2Occ" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Sensor battery level, percent." NAME="Battery Level" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="Z2Bat" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+      </OI>
+    </OI>
+    <OI DESCR="Example building and energy KPIs." NAME="Site Summary" TYPE="system.base.Folder">
+      <OI DESCR="Instantaneous building electrical load, kW." NAME="Total Electrical Load kW" TYPE="server.point.AV">
+        <PI Name="Value" Value="0">
+          <Reference DeltaFilter="0" Object="../../Simulation" Property="TotalLoad" Retransmit="0" TransferRate="10"/>
+        </PI>
+      </OI>
+      <OI DESCR="Instantaneous grid import, kW." NAME="Total Utility kW" TYPE="server.point.AV">
+        <PI Name="Value" Value="0">
+          <Reference DeltaFilter="0" Object="../../Simulation" Property="TotalUtility" Retransmit="0" TransferRate="10"/>
+        </PI>
+      </OI>
+      <OI DESCR="Instantaneous on-site renewable generation, kW." NAME="Renewable Generation kW" TYPE="server.point.AV">
+        <PI Name="Value" Value="0">
+          <Reference DeltaFilter="0" Object="../../Simulation" Property="Renewable" Retransmit="0" TransferRate="10"/>
+        </PI>
+      </OI>
+      <OI DESCR="Building energy use intensity, kWh per square meter per year." NAME="Energy Use Intensity" TYPE="server.point.AV">
+        <PI Name="Value" Value="0">
+          <Reference DeltaFilter="0" Object="../../Simulation" Property="EnergyInt" Retransmit="0" TransferRate="10"/>
+        </PI>
+      </OI>
+      <OI DESCR="Grid carbon intensity, gCO2 per kWh." NAME="Carbon Intensity" TYPE="server.point.AV">
+        <PI Name="Value" Value="0">
+          <Reference DeltaFilter="0" Object="../../Simulation" Property="CarbonInt" Retransmit="0" TransferRate="10"/>
+        </PI>
+      </OI>
+      <OI DESCR="Average occupied space temperature, deg C." NAME="Average Space Temperature" TYPE="server.point.AV">
+        <PI Name="Value" Value="0">
+          <Reference DeltaFilter="0" Object="../../Simulation" Property="MeanTemp" Retransmit="0" TransferRate="10"/>
+        </PI>
+      </OI>
+      <OI DESCR="Average occupied space relative humidity, percent." NAME="Average Space Humidity" TYPE="server.point.AV">
+        <PI Name="Value" Value="0">
+          <Reference DeltaFilter="0" Object="../../Simulation" Property="MeanHum" Retransmit="0" TransferRate="10"/>
+        </PI>
+      </OI>
+      <OI DESCR="Count of currently occupied zones." NAME="Occupied Zones" TYPE="server.point.IV">
+        <PI Name="Value" Value="0">
+          <Reference DeltaFilter="0" Object="../../Simulation" Property="OccZones" Retransmit="0" TransferRate="10"/>
+        </PI>
+      </OI>
+      <OI DESCR="Instantaneous load and generation. The Simulation program totals these into the meter counters." NAME="Loads" TYPE="system.base.Folder">
+        <OI DESCR="Instantaneous HVAC electrical load, kW." NAME="HVAC kW" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="HvacKw" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Instantaneous lighting load, kW." NAME="Lighting kW" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="LightKw" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Instantaneous small power load, kW." NAME="Small Power kW" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="SmallKw" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Instantaneous EV charging load, kW." NAME="EV Charging kW" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="EvKw" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Instantaneous solar generation, kW." NAME="Solar kW" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="SolarKw" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Instantaneous water flow, cubic meters per hour." NAME="Water Flow" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="WaterFlow" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+        <OI DESCR="Instantaneous gas flow, cubic meters per hour." NAME="Gas Flow" TYPE="server.point.AV">
+          <PI Name="Value" Value="0">
+            <Reference DeltaFilter="0" Object="../../../Simulation" Property="GasFlow" Retransmit="0" TransferRate="10"/>
+          </PI>
+        </OI>
+      </OI>
+    </OI>
+  </OI>
+</ExportedObjects>
+
+</ObjectSet>

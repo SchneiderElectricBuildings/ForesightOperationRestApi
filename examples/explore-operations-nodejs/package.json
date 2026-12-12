@@ -1,0 +1,19 @@
+{
+  "name": "foresight-rest-explore-operations-nodejs",
+  "version": "1.0.0",
+  "description": "Download the Foresight Operation REST API specification and list its operations",
+  "type": "module",
+  "main": "explore_operations.js",
+  "private": true,
+  "scripts": {
+    "start": "node explore_operations.js",
+    "test": "node explore_operations.js --help"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "16.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "foresight-rest-quickstart-nodejs",
+  "version": "1.0.0",
+  "description": "Log on to a Foresight Operation server and read the object tree root",
+  "type": "module",
+  "main": "quickstart.js",
+  "private": true,
+  "scripts": {
+    "start": "node quickstart.js",
+    "test": "node quickstart.js --help"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "16.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

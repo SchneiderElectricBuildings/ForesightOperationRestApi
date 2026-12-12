@@ -1,0 +1,19 @@
+{
+  "name": "foresight-rest-subscriptions-nodejs",
+  "version": "1.0.0",
+  "description": "Subscribe to a Foresight Operation value and receive changes by long poll",
+  "type": "module",
+  "main": "subscribe.js",
+  "private": true,
+  "scripts": {
+    "start": "node subscribe.js",
+    "test": "node subscribe.js --help"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "16.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
