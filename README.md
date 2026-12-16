@@ -57,7 +57,9 @@ demo.
 ## Postman collection
 
 The repository also ships a Postman collection that exercises every operation and renders several
-responses as styled visualizations, with a guided demo and a Force and unforce folder. See
+responses as styled visualizations, with a guided tour, the writes in a folder of their own, and one
+request per kind of error. Two environments, TEST and PROD, read your credentials from the Postman
+Vault, and the requests that write run only in TEST. See
 [`postman/`](postman/README.md) and the [Using the Postman Collection](docs/using-the-postman-collection.md)
 guide, and see every visualization in the [Visualizer Gallery](docs/visualizer-gallery.md).
 
