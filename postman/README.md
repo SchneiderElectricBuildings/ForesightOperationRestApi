@@ -1,76 +1,143 @@
 # Postman Collection
 
-A Postman collection for the EcoStruxure&trade; Foresight Operation REST API, with a visualizer-driven
-demo and a request for every operation. It covers specification 1.113.
+![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)
 
-Table – Files in this folder
+> This folder holds one API collection in the Postman Collection Format v2.1, with one environment
+> file per kind of server. The visualizations use the Postman visualizer, so they draw in Postman.
+> The requests and their tests also run in other clients and headless.
 
-| File | What it is |
+## Goal
+
+Gives you every operation of the EcoStruxure&trade; Foresight Operation REST API in one collection,
+without writing code, and shows what the API gives an application. The requests in the tour draw their
+answer in the **Visualize** tab of the response pane, as live value tiles, an air handling unit with its
+values, a subscription watching a change, an event log and a trend chart. It covers specification 1.113.
+
+The collection contains six folders.
+
+- `0 Start here` logs on, checks that the server answers, and resets the session.
+- `1 Tour` holds the visual demo, from Demo 0 to Demo 7. Send Demo 0 first.
+- `2 History` reads trend log records and the event log, by time range, type and source, with paging.
+- `3 REST reference` holds every read of the API, by resource, and the subscription requests.
+- `4 Writes (test servers only)` holds the requests that write or force a value. They are sent only
+  in the TEST environment.
+- `5 Errors you will meet` provokes each kind of error answer on purpose and explains it, being a
+  `401` with an empty body, a `400` with error 589863, a `404` with an empty body, an `error` object in
+  a `200`, and the `propertyErrors` of a refused write.
+
+## Prerequisites
+
+- Postman, desktop app or web
+- A Foresight Operation server with the REST API enabled, and an account on it that is in no group
+  requiring multi-factor authentication (see [Getting Started](../docs/getting-started.md))
+- Network, outbound HTTPS to your server
+
+## Files
+
+| File | Purpose |
 | --- | --- |
-| `EcoStruxure_Foresight_Operation_REST_API.postman_collection.json` | The collection, 69 requests in 10 folders, with HTML visualizations |
-| `Foresight_Operation_Local.postman_environment.json` | A matching environment with empty credentials, ready to fill in |
+| `EcoStruxure_Foresight_Operation_REST_API.postman_collection.json` | The collection, with its six folders |
+| `Foresight_Operation_TEST.postman_environment.json` | The environment "Foresight Operation - TEST", for a test server, with references to the TEST vault secrets. Writes are allowed |
+| `Foresight_Operation_PROD.postman_environment.json` | The environment "Foresight Operation - PROD", for a server that runs a building, with references to the PROD vault secrets. Writes are not sent |
+| `SECURITY.md` | How the collection handles credentials, the network and data |
 
-## Import and run, in five minutes
+## Steps
 
-1. In Postman, select **Import** and choose both files in this folder.
-2. Select the **Foresight Operation REST API - Local** environment, top right.
-3. Set the environment values:
-   - `serverUrl`, your server's HTTPS address. The default is `https://localhost:443`. `baseUrl` is
-     derived as `{{serverUrl}}/restapi/v1`.
-   - `username` and `password`, a Foresight Operation account.
-   - `object_path`, the folder the Objects (by path) requests read. The default is
-     `/Server 1/REST API Examples`.
-4. Open **Demo (Visualizer)** and run the requests in order from **Demo 0**. Each one renders a styled
-   view in the **Visualize** tab.
+### 1. Import the Collection and Both Environments
 
-## What is inside
+Follow [Using the Postman Collection](../docs/using-the-postman-collection.md) and import the three
+files. The environments are separate files, so switching between a test server and a server that runs
+a building is a choice in the environment list, and nothing in the collection changes.
 
-Table – Folders
+### 2. Add Your Credentials to the Vault
 
-| Folder | Covers |
+Each environment reads two credentials from your Postman Vault. Add the secrets of every environment
+you use.
+
+| Environment | Vault secrets |
 | --- | --- |
-| **Authentication** | The cookie logon handshake, and a reset-session request |
-| **Demo (Visualizer)** | A guided tour with HTML visualizations that browse the tree, read live values, draw the air handling unit, subscribe and watch a change, read the event log, chart a trend log, see the control-plane refusal, and download the specification |
-| **Objects** | Read and write objects by id, including children, properties, and values |
-| **Objects (by path)** | The same reads addressed by path |
-| **Force and unforce** | Force a value, force until a time, release it, and the error cases, with a visualizer |
-| **Collections** | Read collections and their values |
-| **Trend logs** | Read trend log history by time range, with paging |
-| **Event log** | Read events by type, source, and time, with paging |
-| **Subscriptions** | Create, add to, poll, and delete subscriptions |
-| **Testing and utilities** | Helpers for ids, paths, and session state |
+| Foresight Operation - TEST | `FORESIGHT_TEST_USERNAME`, `FORESIGHT_TEST_PASSWORD` |
+| Foresight Operation - PROD | `FORESIGHT_PROD_USERNAME`, `FORESIGHT_PROD_PASSWORD` |
 
-## The visualizations
+No file in this folder contains a credential. Set `serverUrl` in each environment to your server's
+HTTPS address. `baseUrl` is derived as `{{serverUrl}}/restapi/v1`.
 
-Several requests set a visualization with `pm.visualizer.set`, so the **Visualize** tab shows a
-dashboard, value tiles with sparklines, a trend chart, or a status banner instead of raw JSON. The
-demo folder is built around them, and the **Force a value** request shows the forced result as a
-banner. The charts are drawn in the response pane and load nothing from the internet.
+### 3. Start Here
+
+Select an environment, then send `Cookie authentication flow` in `0 Start here`. It logs on with the
+Basic credentials of the environment, and the server returns a `CSPCID` session cookie that the
+collection sends on every later request.
+
+### 4. Take the Tour
+
+Send the requests in `1 Tour` from Demo 0, with the **Visualize** tab open. For the subscription demo,
+open Demo 3b and Demo 3c in two tabs, send 3b, then 3c, then look at 3b.
 
 Demo 7 needs the specification access window. Before you send it, an operator runs **Grant
 specification access** on REST API Server Configuration in WorkStation. The window stays open for 3
 minutes, and outside it the server answers 403, by design.
 
-## Authentication, how it works here
+### 5. Use the References
 
-The collection uses collection-level **Basic** authentication with `{{username}}` and `{{password}}`.
-The first request logs on and the server returns a `CSPCID` session cookie. A collection script keeps
-that cookie and sends it on every later request, so the Postman cookie allowlist is not needed. An
-idle session ends after 180 seconds, so after 170 seconds without a request the script drops the
-cookie and the next request logs on again with the Basic credentials. The **Reset session** request
-drops the cookie on purpose, to start a fresh session.
+Send the requests in `2 History` and `3 REST reference` from the top of each folder. A list request
+stores the id of an item it returned, such as `trendlog_id` or `collection_id`, so the requests after it
+have an id, and a paged read stores `page_ref` when more pages follow.
 
-## Safety
+### 6. Write on a Test Server Only
 
-The demo, the Objects write requests and the Force folder write to and force one demo point, the one
-*Demo 0* stores in `demo_point_id`, then restore and release it. Point the demo variables at
-a demo or test point, not a live control point, and read the request descriptions before running one
-against a production server. Forcing a value has real-world effect.
+The requests in `4 Writes (test servers only)`, Demo 3c, Demo 3e and Demo 6a in `1 Tour`, and the two
+force errors in `5 Errors you will meet` change a value on the server. They are sent only when the
+selected environment sets `writesAllowed` to `true`, which the TEST environment does. In the PROD
+environment they are not sent, and their tests are skipped. They act on the demo point that Demo 0
+stores in `demo_point_id`, then restore and release it. Forcing a value has real-world effect, so point
+the demo variables at a demo or test point, never a live control point.
 
-## See also
+### 7. Meet the Errors
 
+Send the requests in `5 Errors you will meet`. Each one provokes one kind of error answer, and the
+**Visualize** tab names it and says what to do. Most errors arrive as HTTP 200 with an `error` object
+or a `propertyErrors` list, so a client reads the body as well as the status. See
+[Error Reference](../docs/error-reference.md).
+
+## Expected Outcome
+
+- Every request's tests pass in the test results panel, and in the PROD environment the writes are
+  skipped.
+- `Demo 2b - The air handling unit` draws the unit as a cutaway with its live values, its fans turning
+  when the values say they run. A component the unit has no point for is drawn as an empty dashed
+  frame.
+- `Demo 3b` receives the change that `Demo 3c` writes.
+- Each request in `5 Errors you will meet` explains the error it provokes.
+
+### What the Pages Look Like
+
+These pages were drawn from real answers of a server running the [demo database](../demo/README.md).
+Every page is in the [Visualizer Gallery](../docs/visualizer-gallery.md).
+
+![Demo 2b, the air handling unit with its fans turning](../images/visualizers/demo2b-air-handler.gif)
+
+## Notes
+
+### Authentication, How It Works Here
+
+The collection uses collection-level **Basic** authentication with `{{username}}` and `{{password}}`,
+which the environment reads from the vault. The first request logs on and the server returns a
+`CSPCID` session cookie. A collection script keeps that cookie and sends it on every later request, so
+the Postman cookie allowlist is not needed. An idle session ends after 180 seconds, so after 170
+seconds without a request the script drops the cookie and the next request logs on again. The
+**Reset session** request drops the cookie on purpose, to start a fresh session.
+
+### Running Headless
+
+The vault references are resolved by the Postman app only. To run the collection with Newman or the
+Postman CLI, pass `username` and `password` as environment variables at run time, for example with
+`--env-var`, and never write them into the environment file.
+
+## What's Next
+
+- [Using the Postman Collection](../docs/using-the-postman-collection.md)
+- [Visualizer Gallery](../docs/visualizer-gallery.md)
 - [Getting Started](../docs/getting-started.md)
 - [Authentication and Sessions](../docs/authentication-and-sessions.md)
-- [Using the Postman Collection](../docs/using-the-postman-collection.md)
-- [Retrieving the API Specification](../docs/retrieving-the-api-specification.md), for the spec the
-  collection is built from
+- [Retrieving the API Specification](../docs/retrieving-the-api-specification.md), for the specification
+  the collection is built from

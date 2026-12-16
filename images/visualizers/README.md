@@ -1,6 +1,6 @@
 # Visualizer Gallery
 
-Every request in the **Demo (Visualizer)** folder of the
+Every request in the **1 Tour** folder of the
 [Postman collection](../../docs/using-the-postman-collection.md) renders its response in the
 **Visualize** tab. This page shows each one, drawn from real responses of a Foresight Operation server
 running the [demo database](../../demo/README.md). Select an image to open it at full size. The
